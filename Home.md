@@ -1,1 +1,1 @@
-Welcome to the VRelax:Investigation of Relaxing wiki!
+Welcome to the VRelax: Investigation of Relaxing wiki!
