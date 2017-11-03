@@ -8,7 +8,11 @@ In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disrup
 3. Exhaustion stage:
    1. Body's resources are run out.
 
-Stress increases muscle tension of all muscles of the body, including vocal chords. Therefore, production of speech is affected directly or indirectly because of tension -which leads effects on physiological mictoremor that is present in speech-. 
+Stress increases muscle tension of all muscles of the body, including vocal chords. Therefore, production of speech is affected directly or indirectly because of tension -which leads effects on physiological mictoremor that is present in speech-. **Microtremor** is, in short, low amplitude oscillation of reflex mechanism, and it controls the tension and the length of stressed muscle. Microtremor occurs because of _finite transmission delay_ between neurons to/from muscle. With the frequencies of microtremors, stress levels can be classified (such as 8-12 Hz. freq. for stressed person).
+
+# How is Voice Stress Analyzed?
+
+We know that analyzing voice stress is a critical process for various areas like law enforcement and military. While analyzing voice of an individual, we should also consider detection of deception. Therefore, using physiological microtremor with other voice characteristics such as tone and pitch (knowledge of tremors with the signal processing)  for VSA (voice stress analysis) products is much more suitable process.
 
 
 ***
