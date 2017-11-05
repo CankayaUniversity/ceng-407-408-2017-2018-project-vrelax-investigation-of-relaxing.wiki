@@ -11,7 +11,12 @@ In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disrup
 Stress increases muscle tension of all muscles of the body, including vocal chords. Therefore, production of speech is affected directly or indirectly because of tension -which leads effects on physiological mictoremor that is present in speech-. **Microtremor** is, in short, low amplitude oscillation of reflex mechanism, and it controls the tension and the length of stressed muscle. Microtremor occurs because of _finite transmission delay_ between neurons to/from muscle. With the frequencies of microtremors, stress levels can be classified (such as 8-12 Hz. freq. for stressed person)<sup>[2]</sup>.
 
 # Theory of Voice Stress Analysis
-There is a basic term for all voice stress analysis processes, which is micro-muscle tremors (MMT)<sup>[4]</sup>.
+There is a basic term for all voice stress analysis processes, which is micro-muscle tremors (MMT). These microtremors also occur in muscles used to generate sound while producing speech. Vibration in 8 to 12 Hz range is valid for every muscles in the body, including vocal chords; and this range points the relaxed (neutral) voice <sup>[4]</sup>. Analysis process is accomplished by using different databases. The most known database is SUSAS (Speech Under Stress Database). This database includes five domains, consisting of various of stress and emotions. 44 speakers generated 16,000 isolated-word utterances. These five stress domains are:
+1. Psychiatric Analysis Data (speech under fear, anxiety, and depression)
+2. Talking Styles (fast, slow, soft, angry, loud, question, clear)
+3. Single tracking computer response task or speech produced in noise (Lompard effect)
+4. Dual tracking computer response task
+5. Subject motion-fear tasks (G-force, Lompard effect, noise, fear)<sup>[5]</sup>
 
 # What is Empirical Mode Decomposition?
 
@@ -36,3 +41,5 @@ Empirical Mode Decomposition
 <sup>[3]</sup>Analysis of Stress in Speech Using Empirical Mode Decomposition
 
 <sup>[4]</sup>Evaluation of Voice Stress Analysis Technology
+
+<sup>[5]</sup>Analysis and compensation of speech under stress and noise for environmental robustness in speech recognition
