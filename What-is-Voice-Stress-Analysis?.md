@@ -26,6 +26,9 @@ Teager pointed that analysing speech signals according to energy required to gen
 
 ![Figure 1: Flowchart of the TEO-CB analysis[6].](http://imageshack.com/a/img923/1442/LQtk0l.jpg)
 
+_Figure 1: Flowchart of the TEO-CB analysis <sup>[6]</sup>._
+
+
 ## Speech Stress Analysis based on Lie Detector for Loyalty Test
 
 Lie detectors are used in especially military-based organizations. Blood pressure, ECG (pulse), EEG, number of eyes blinking per minute, lip movements, leg and hand movements are critical resources to find the result. Software application used for this system is focused on computer network system and neural network of human being <sup>[7]</sup>. Sample process is shown below:
@@ -36,9 +39,18 @@ Liar: I was not in the picture."<sup>[7]</sup>
 
 ![Figure 2: Police Enquiry (Police Voice)[7]](http://imageshack.com/a/img923/8622/OAaVVK.jpg)
 
+_Figure 2: Police Enquiry (Police Voice) <sup>[7]</sup>_
+
+
 ![Figure 3: Voice Speech of a Normal Person (Normal Pitch)[7]](http://imageshack.com/a/img923/1833/jUGSl3.jpg)
 
+_Figure 3: Voice Speech of a Normal Person (Normal Pitch) <sup>[7]</sup>_
+
+
 ![Figure 4: Voice Speech of an Abnormal Person (High Pitch)[7]](http://imageshack.com/a/img923/6929/plkVnn.jpg)
+
+_Figure 4: Voice Speech of an Abnormal Person (High Pitch) <sup>[7]</sup>_
+
 
 # What is Empirical Mode Decomposition?
 
