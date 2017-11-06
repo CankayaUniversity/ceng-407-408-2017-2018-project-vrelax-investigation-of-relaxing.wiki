@@ -18,6 +18,28 @@ There is a basic term for all voice stress analysis processes, which is micro-mu
 4. Dual tracking computer response task
 5. Subject motion-fear tasks (G-force, Lompard effect, noise, fear)<sup>[5]</sup>
 
+# Similar Works
+
+## Speech Analysis Using Teager Energy Operator
+
+Teager pointed that analysing speech signals according to energy required to generate signals. He also derived a nonlinear energy-tracking operator which is Teager Energy Operator (TEO). According to He, Lech, Memon, and Allen (2008), "The production of a speech signal could be regarded as an effect of amplitude and frequency modulation of separate oscillatory waves in the vocal tract. Therefore, speech signals could be modelled as a combination of several amplitude and frequency modulated (AM-FM) oscillatory components." <sup>[6]</sup>.
+
+![Figure 1: Flowchart of the TEO-CB analysis[6].](http://imageshack.com/a/img923/1442/LQtk0l.jpg)
+
+## Speech Stress Analysis based on Lie Detector for Loyalty Test
+
+Lie detectors are used in especially military-based organizations. Blood pressure, ECG (pulse), EEG, number of eyes blinking per minute, lip movements, leg and hand movements are critical resources to find the result. Software application used for this system is focused on computer network system and neural network of human being <sup>[7]</sup>. Sample process is shown below:
+
+"Police Enquiry Question: When you plan to rob the cash from the bank?
+Normal Person: No sir, I came to deposit the cash, in the meanwhile they tried to snatch the cash from the casher.
+Liar: I was not in the picture."<sup>[7]</sup>
+
+![Figure 2: Police Enquiry (Police Voice)[7]](http://imageshack.com/a/img923/8622/OAaVVK.jpg)
+
+![Figure 3: Voice Speech of a Normal Person (Normal Pitch)[7]](http://imageshack.com/a/img923/1833/jUGSl3.jpg)
+
+![Figure 4: Voice Speech of an Abnormal Person (High Pitch)[7]](http://imageshack.com/a/img923/6929/plkVnn.jpg)
+
 # What is Empirical Mode Decomposition?
 
 We know that analyzing voice stress is a critical process for various areas like law enforcement and military. While analyzing voice of an individual, we should also consider detection of deception. Therefore, using physiological microtremor with other voice characteristics such as tone and pitch (knowledge of tremors with the signal processing) for VSA (voice stress analysis) products is much more suitable process<sup>[2]</sup>.
@@ -35,11 +57,14 @@ envelope defined by the local minima is zero."<sup>[3]</sup>
 <sup>[1]</sup>According to [Dictionary.com](http://www.dictionary.com/browse/homeostasis): 
 > The tendency of a system, especially the physiological system of higher animals, to maintain internal stability, owing to the coordinated response of its parts to any situation or stimulus that would tend to disturb its normal condition or function.
 
-<sup>[2]</sup>Analysis of Stress in Speech Using Adaptive
-Empirical Mode Decomposition
+<sup>[2]</sup>Analysis of Stress in Speech Using Adaptive Empirical Mode Decomposition
 
 <sup>[3]</sup>Analysis of Stress in Speech Using Empirical Mode Decomposition
 
 <sup>[4]</sup>Evaluation of Voice Stress Analysis Technology
 
 <sup>[5]</sup>Analysis and compensation of speech under stress and noise for environmental robustness in speech recognition
+
+<sup>[6]</sup>Recognition of Stress in Speech using Wavelet Analysis and Teager Energy Operator
+
+<sup>[7]</sup>Speech Stress Analysis based on Lie Detector for Loyalty Test
