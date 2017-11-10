@@ -99,11 +99,11 @@ Researchers who want to create an environment in VR for the purpose of clinical 
 
 <sup>[7]</sup>A. Suresh and H. Shaheen, "Speech Stress Analysis based on Lie Detector for Loyalty Test", International Journal of Printing, Packaging & Allied Sciences, vol. 4, no. 1, pp. 631-638, 2016.
 
-<sup>[8]</sup>Repetto, C., Gaggioli, A., Pallavicini, F., Cipresso, P., Raspelli, S., & Riva, G. (2013). Virtual reality and mobile phones in the treatment of generalized anxiety disorders: A phase-2 clinical trial. Personal and Ubiquitous Computing, 17(2), 253–260.
+<sup>[8]</sup>C. Repetto, A. Gaggioli, F. Pallavicini, P. Cipresso, S. Raspelli & G. Riva, "Virtual reality and mobile phones in the treatment of generalized anxiety disorders: A phase-2 clinical trial". Personal and Ubiquitous Computing, 17(2), pp. 253–260, 2015.
 
 <sup>[9]</sup>A. Rizzo, J. Difede, B. Rothbaum, J. M. Daughtry and G. Reger, "Virtual Reality As A Tool For Delivering PTSD Exposure Therapy," 2013.
 
-<sup>[10]</sup>P. Oskam, "Virtual Reality Exposure Therapy (VRET) effectiveness and improvement.", in 2nd Twente Student Conference on IT, Twente, 2005, pp. 1-3.
+<sup>[10]</sup>P. Oskam, "Virtual Reality Exposure Therapy (VRET) effectiveness and improvement.", in 2nd Twente Student Conference on IT, Twente, pp. 1-3, 2005.
 
 <sup>[11]</sup>J. Difede and H. Hoffman, "Virtual Reality Exposure Therapy for World Trade Center Post-traumatic Stress Disorder: A Case Report", CyberPsychology & Behavior, vol. 5, no. 6, pp. 529-535, 2002.
 
