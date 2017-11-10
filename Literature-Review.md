@@ -87,17 +87,17 @@ Researchers who want to create an environment in VR for the purpose of clinical 
 <sup>[1]</sup>According to [Dictionary.com](http://www.dictionary.com/browse/homeostasis): 
 > The tendency of a system, especially the physiological system of higher animals, to maintain internal stability, owing to the coordinated response of its parts to any situation or stimulus that would tend to disturb its normal condition or function.
 
-<sup>[2]</sup>Analysis of Stress in Speech Using Adaptive Empirical Mode Decomposition
+<sup>[2]</sup>J. Zhang, N. Mbitiru, P. Tay and R. Adams, "Analysis of Stress in speech using adaptive Empirical Mode Decomposition", 2009 Conference Record of the Forty-Third Asilomar Conference on Signals, Systems and Computers, 2009.
 
-<sup>[3]</sup>Analysis of Stress in Speech Using Empirical Mode Decomposition
+<sup>[3]</sup>J. Zhang, N. Mbitiru, P. Tay and R. Adams, "Analysis of Stress in Speech Using Empirical Mode Decomposition", Proceedings of The 2008 IAJC-IJME International Conference, 2008.
 
-<sup>[4]</sup>Evaluation of Voice Stress Analysis Technology
+<sup>[4]</sup>C. Hopkins, R. Ratley, D. Benincasa and J. Grieco, "Evaluation of Voice Stress Analysis Technology", Proceedings of the 38th Annual Hawaii International Conference on System Sciences, 2005.
 
-<sup>[5]</sup>Analysis and compensation of speech under stress and noise for environmental robustness in speech recognition
+<sup>[5]</sup>J. Hansen, "Analysis and compensation of speech under stress and noise for environmental robustness in speech recognition", Speech Communication, vol. 20, no. 1-2, pp. 151-173, 1996.
 
-<sup>[6]</sup>Recognition of Stress in Speech using Wavelet Analysis and Teager Energy Operator
+<sup>[6]</sup>L. He, M. Lech, S. Memon and N. Allen, "Recognition of Stress in Speech using Wavelet Analysis and Teager Energy Operator", Interspeech, 2008.
 
-<sup>[7]</sup>Speech Stress Analysis based on Lie Detector for Loyalty Test
+<sup>[7]</sup>A. Suresh and H. Shaheen, "Speech Stress Analysis based on Lie Detector for Loyalty Test", International Journal of Printing, Packaging & Allied Sciences, vol. 4, no. 1, pp. 631-638, 2016.
 
 <sup>[8]</sup>Repetto, C., Gaggioli, A., Pallavicini, F., Cipresso, P., Raspelli, S., & Riva, G. (2013). Virtual reality and mobile phones in the treatment of generalized anxiety disorders: A phase-2 clinical trial. Personal and Ubiquitous Computing, 17(2), 253–260.
 
