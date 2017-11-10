@@ -1,7 +1,7 @@
-                                    VRelax: Investigation of Relaxing Literature Review
-                                            Görkem Narinoğlu & Umut Efiloğlu
-                                  c1411041@student.cankaya.edu.tr, c1311016@student.cankaya.edu.tr
-                                        
+                                 VRelax: Investigation of Relaxing Literature Review
+                                         Görkem Narinoğlu & Umut Efiloğlu
+                               c1411041@student.cankaya.edu.tr, c1311016@student.cankaya.edu.tr
+                                       
 # Abstract
 
 In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. "TODO for Project Report"
