@@ -4,7 +4,7 @@
                                        
 # Abstract
 
-In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. "TODO for Project Report"
+In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. "TODO in Project Report"
 
 # 1. What is stress?
 In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disruption can occur for two reasons such as _psychological stimuli_ and _physical stimuli_. These stimuli can be very different factors around us. High level noise, extremely hot and/or cold degrees can be given as examples to physical stimuli; various emotions and insomnia are examples to psychological stimuli. According to Hans Seyle (2011), stress is divided into three stages:
