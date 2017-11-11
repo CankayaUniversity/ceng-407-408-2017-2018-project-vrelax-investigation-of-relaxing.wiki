@@ -1,3 +1,7 @@
+                     VRelax: Investigation of Relaxing Literature Review
+                              Görkem Narinoğlu & Umut Efiloğlu
+                 c1411041@student.cankaya.edu.tr, c1311016@student.cankaya.edu.tr
+
 Welcome to the VRelax: Investigation of Relaxing Project wiki, a collection of information about this project including two parts; 
 * Voice stress analysis and voice recognition
 * VR Application with multiple relaxation scenarios
