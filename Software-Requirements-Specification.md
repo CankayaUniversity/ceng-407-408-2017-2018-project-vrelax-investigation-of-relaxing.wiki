@@ -9,3 +9,16 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1. Purpose
+The purpose of this document is describing the VR application which is called VRelax: Investigation of Relaxing. This application aims to reduce stress with relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights and by recognizing their voice; analyze their stress amount and make inferences from it to analyze stress better. This document includes detailed information about requirements of the project. It explains user characteristics, software and hardware requirements, interfaces, project development methodologies. This document identifies the concerns of the stakeholders and how users interact with the application.
+### 1.2. Scope
+### 1.3. Glossary
+**Term:** Definition    
+**Participant:** The user who interacts with the simulation environment. Mostly students in this case  
+**Stakeholders:** Person who contributes anything to the project  
+**Virtual Environment:** Computer-generated, three-dimensional representation of a real world  
+**Virtual Reality (VR):** A realistic and immersive simulation of a three-dimensional environment which the user interacts  
+**Voice Recognition:** The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup>  
+**Voice Stress Analysis:** Deception of stress measured in the voice using voice recognition.  
+**HTC Vive:** Head-mounted virtual reality glasses with motion sensors  
+### 1.4. References
+<sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
