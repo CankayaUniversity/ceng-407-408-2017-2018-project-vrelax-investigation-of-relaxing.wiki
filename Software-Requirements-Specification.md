@@ -11,6 +11,13 @@ Table of Contents
 ### 1.1. Purpose
 The purpose of this document is describing the VR application which is called VRelax: Investigation of Relaxing. This application aims to reduce stress with relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights and by recognizing their voice; analyze their stress amount and make inferences from it to analyze stress better. This document includes detailed information about requirements of the project. It explains user characteristics, software and hardware requirements, interfaces, project development methodologies. This document identifies the concerns of the stakeholders and how users interact with the application.
 ### 1.2. Scope
+
+TODO In this subsection:
+(1)	 Identify the software product(s) to be produced by name  
+(2)	 Explain what the software product(s) will, and, if necessary, will not do  
+(3)	 Describe the application of the software being specified, including relevant benefits, objectives, and goals    
+(4)	 Be consistent with similar statements in higher-level specifications if they exist  
+
 ### 1.3. Glossary
 **Term:** Definition    
 **Participant:** The user who interacts with the simulation environment. Mostly students in this case  
@@ -22,3 +29,5 @@ The purpose of this document is describing the VR application which is called VR
 **HTC Vive:** Head-mounted virtual reality glasses with motion sensors  
 ### 1.4. References
 <sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
+### 1.5. Overview
+The remainder of this document includes two parts. The second part of the document provides overall description about VRelax: Investigation of Relaxing including development methodology and user characteristics. The third part explains functionalities of VRelax: Investigation of Relaxing. Brief descriptions are provided and use cases explained in detail with diagrams. This section also includes software system attributes described in technical terms.
