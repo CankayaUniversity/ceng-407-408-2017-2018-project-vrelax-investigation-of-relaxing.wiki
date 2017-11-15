@@ -4,9 +4,11 @@
                                        
 # Abstract
 
-In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. "TODO in Project Report"
+In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. This paper investigates different stress analysis techniques and researches in this area. We also identified similar works done in virtual reality. Paper concludes with explaining game engine to create virtual environment. 
 
-# 1. What is stress?
+# 1. Introduction
+
+# 2. What is stress?
 In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disruption can occur for two reasons such as _psychological stimuli_ and _physical stimuli_. These stimuli can be very different factors around us. High level noise, extremely hot and/or cold degrees can be given as examples to physical stimuli; various emotions and insomnia are examples to psychological stimuli. According to Hans Seyle (2011), stress is divided into three stages:
 1. Alarm stage:
    1. Body identifies stressor.
@@ -18,7 +20,7 @@ In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disrup
 
 Stress increases muscle tension of all muscles of the body, including vocal chords. Therefore, production of speech is affected directly or indirectly because of tension -which leads effects on physiological mictoremor that is present in speech-. **Microtremor** is, in short, low amplitude oscillation of reflex mechanism, and it controls the tension and the length of stressed muscle. Microtremor occurs because of _finite transmission delay_ between neurons to/from muscle. With the frequencies of microtremors, stress levels can be classified (such as 8-12 Hz. freq. for stressed person)<sup>[2]</sup>.
 
-## 1.1. Theory of Voice Stress Analysis
+## 2.1. Theory of Voice Stress Analysis
 There is a basic term for all voice stress analysis processes, which is micro-muscle tremors (MMT). These microtremors also occur in muscles used to generate sound while producing speech. Vibration in 8 to 12 Hz range is valid for every muscles in the body, including vocal chords; and this range points the relaxed (neutral) voice <sup>[4]</sup>. Analysis process is accomplished by using different databases. The most known database is SUSAS (Speech Under Stress Database). This database includes five domains, consisting of various of stress and emotions. 44 speakers generated 16,000 isolated-word utterances. These five stress domains are:
 1. Psychiatric Analysis Data (speech under fear, anxiety, and depression)
 2. Talking Styles (fast, slow, soft, angry, loud, question, clear)
@@ -26,9 +28,9 @@ There is a basic term for all voice stress analysis processes, which is micro-mu
 4. Dual tracking computer response task
 5. Subject motion-fear tasks (G-force, Lompard effect, noise, fear)<sup>[5]</sup>
 
-## 1.2. Similar Works
+## 2.2. Similar Works
 
-### 1.2.1. Speech Analysis Using Teager Energy Operator
+### 2.2.1. Speech Analysis Using Teager Energy Operator
 
 Teager pointed that analysing speech signals according to energy required to generate signals. He also derived a nonlinear energy-tracking operator which is Teager Energy Operator (TEO). According to He, Lech, Memon, and Allen (2008), "The production of a speech signal could be regarded as an effect of amplitude and frequency modulation of separate oscillatory waves in the vocal tract. Therefore, speech signals could be modelled as a combination of several amplitude and frequency modulated (AM-FM) oscillatory components." <sup>[6]</sup>.
 
@@ -37,7 +39,7 @@ Teager pointed that analysing speech signals according to energy required to gen
 _Figure 1: Flowchart of the TEO-CB analysis <sup>[6]</sup>._
 
 
-### 1.2.2. Speech Stress Analysis based on Lie Detector for Loyalty Test
+### 2.2.2. Speech Stress Analysis based on Lie Detector for Loyalty Test
 
 Lie detectors are used in especially military-based organizations. Blood pressure, ECG (pulse), EEG, number of eyes blinking per minute, lip movements, leg and hand movements are critical resources to find the result. Software application used for this system is focused on computer network system and neural network of human being <sup>[7]</sup>. Sample process is shown below:
 
@@ -47,45 +49,45 @@ Liar: I was not in the picture."<sup>[7]</sup>
 
 ![Figure 2: Police Enquiry (Police Voice)[7]](http://imageshack.com/a/img923/8622/OAaVVK.jpg)
 
-_Figure 2: Police Enquiry (Police Voice) <sup>[7]</sup>_
+_Figure 2: Police Enquiry (Police Voice)_
 
 
 ![Figure 3: Voice Speech of a Normal Person (Normal Pitch)[7]](http://imageshack.com/a/img923/1833/jUGSl3.jpg)
 
-_Figure 3: Voice Speech of a Normal Person (Normal Pitch) <sup>[7]</sup>_
+_Figure 3: Voice Speech of a Normal Person (Normal Pitch)_
 
 
 ![Figure 4: Voice Speech of an Abnormal Person (High Pitch)[7]](http://imageshack.com/a/img923/6929/plkVnn.jpg)
 
-_Figure 4: Voice Speech of an Abnormal Person (High Pitch) <sup>[7]</sup>_
+_Figure 4: Voice Speech of an Abnormal Person (High Pitch)_
 
 
-### 1.2.3. Empirical Mode Decomposition
+### 2.2.3. Empirical Mode Decomposition
 
 We know that analyzing voice stress is a critical process for various areas like law enforcement and military. While analyzing voice of an individual, we should also consider detection of deception. Therefore, using physiological microtremor with other voice characteristics such as tone and pitch (knowledge of tremors with the signal processing) for VSA (voice stress analysis) products is much more suitable process<sup>[2]</sup>.
 
-EMD (Empirical Mode Decomposition) is based on analyzing physical characteristics of the signal within divided time pieces. These decomposed numerous signals are known as IMFs (Intrinsic Mode Functions). These sets of signals must meet with following two conditions, according to Mbitiru, Tay, Zhang, and Adams (2008):
+EMD (Empirical Mode Decomposition) is based on analyzing physical characteristics of the signal within divided time pieces. These decomposed numerous signals are known as IMFs (Intrinsic Mode Functions). These sets of signals must meet with following two conditions, according to Mbitiru, Tay, Zhang, and Adams<sup>[3]</sup>:
 
 "1. The number of extrema and number of zero crossings throughout the dataset must
-either be equal or differ by one at most."<sup>[3]</sup>
+either be equal or differ by one at most."
 
 "2. At any point, the mean value of the envelope defined by local maxima and the
-envelope defined by the local minima is zero."<sup>[3]</sup>
+envelope defined by the local minima is zero."
 
-# 2. Stress in VR Environment
-Stress and stress related problems such as fears and anxiety, are most common troubles that people must deal with in their lives. Nowadays, because of the stress that its levels rise for different reasons, the quality of people lives decreases and their personal and professional lives are negatively affected <sup>[8]</sup>. Virtual reality is used in many therapies in recent years <sup>[9]</sup> thus it is possible to reduce stress with the use of this technology too <sup>[10]</sup>.  This method is called virtual reality therapy -which is also known as VRET (Virtual Reality Exposure Therapy)- is a kind of occupational or psychological therapy which is used with the technology of virtual reality. In this kind of therapy, patients present in a digitally created environments and complete their special tasks. It is a proved effective way at treating PTSD (Posttraumatic Stress Disorder) as well as widely used as an alternative way of exposure therapy <sup>[11]</sup>.
+# 3. Stress in VR Environment
+Stress and stress related problems such as fears and anxiety, are most common troubles that people must deal with in their lives. Nowadays, because of the stress that its levels rise for different reasons, the quality of people lives decreases and their personal and professional lives are negatively affected <sup>[8]</sup>. Virtual reality is used in many therapies in recent years <sup>[9]</sup> thus it is possible to reduce stress with the use of this technology too <sup>[10]</sup>.  This method is called virtual reality therapy -which is also known as VRET (Virtual Reality Exposure Therapy)- is a kind of occupational or psychological therapy which is used with the technology of virtual reality. In this kind of therapy, patients present in a digitally created environments and complete their special tasks. It is a proved effective way <sup>[11]</sup> at treating PTSD (Posttraumatic Stress Disorder) as well as widely used as an alternative way of exposure therapy.
 
-Virtual reality therapy has been found useful in many stress related phobias <sup>[12]</sup><sup>[13]</sup> but not all researches met the methodological criteria and it should be noted that none of these studies eliminated stress for all consultant people <sup>[14]</sup><sup>[15]</sup>. Generally, most of them helped to reduce stress and other related anxiety and phobias. According to cyberpsychology science paper <sup>[16]</sup>, people who suffers from PTSD, experience many different simulation stories throughout the VR therapy session and when participants’ traumatic memories triggered, therapists tries to match the virtual environment with the real events. After the examination of which event or stimuli triggered the trauma on the participant, therapists try to calm down the participant and focus the event. With these therapies patients experienced average of %40 decrease on the PTSD that they encounter <sup>[16]</sup>. 
+Virtual reality therapy has been found useful in many stress related phobias <sup>[12]</sup><sup>[13]</sup> but not all researches met the methodological criteria and it should be noted that none of these studies eliminated stress for all consultant people <sup>[14]</sup><sup>[15]</sup>. Generally, most of them helped to reduce stress and other related anxiety and phobias. According to cyberpsychology science paper <sup>[16]</sup>, people who suffers from PTSD, experience many different simulation stories throughout the VR therapy session and when participants’ traumatic memories triggered, therapists tries to match the virtual environment with the real events. After the examination of which event or stimuli triggered the trauma on the participant, therapists try to calm down the participant and focus the event. With these therapies<sup>[16]</sup> patients experienced average of %40 decrease on the PTSD that they encounter. 
 
-There is a software called “Bravemind” which is a VR exposure therapy software created at the USC Institute for Creative Technologies, consists of several scenarios specifically for post-traumatic stress and distributed to many hospitals, military bases and university centers to produce meaningful reduction in stress related syndromes <sup>[17]</sup>.
+There is a software called “Bravemind” which is a VR exposure therapy software created at the USC Institute for Creative Technologies<sup>[17]</sup>, consists of several scenarios specifically for post-traumatic stress and distributed to many hospitals, military bases and university centers to produce meaningful reduction in stress related syndromes.
   
 ![Figure 5: Bravemind Screenshot](http://imageshack.com/a/img923/3766/1kCDaD.png)
 _Figure 5: Bravemind Screenshot_
 
-There are some ethical and legal problems however according to Yellowlees, Holloway and Parish (2012) <sup>[18]</sup>. Article states that these kinds of applications used in mental health could cause ethical and legal problems due to its different clinical techniques. Treatment standards and ethical guidelines must be applied like that occurring in the real-world. “In any clinical setting, clinicians must follow the laws of their field and other existing guidelines.” Security, privacy and confidentiality must be maintained and even if it’s a non-real environment and scenario, the patient must be informed of any exception to confidentiality <sup>[18]</sup>.
+There are some ethical and legal problems however according to Yellowlees, Holloway and Parish<sup>[18]</sup>. Article states that these kinds of applications used in mental health could cause ethical and legal problems due to its different clinical techniques. Treatment standards and ethical guidelines must be applied like that occurring in the real-world. “In any clinical setting, clinicians must follow the laws of their field and other existing guidelines.” Security, privacy and confidentiality must be maintained and even if it’s a non-real environment and scenario, the patient must be informed of any exception to confidentiality.
 
-## 2.1. Using Game Engine to Create Realistic Environment
-Researchers who want to create an environment in VR for the purpose of clinical simulations must deal with some problems. These kinds of simulations require good real-life looking graphics and realistic effects and physics. Creating an entire software platform is hard to do so most of the developers use game engines for creating the world they want. One current engine for VR development that meets all the problems above is Unreal Engine from Epic Games. Unreal Engine is an open source game engine, so developers can edit existing functionalities and create new ones. They can simulate new scenarios or can take a base scenario created by thousands of people on the web <sup>[19]</sup>.
+## 3.1. Using Game Engine to Create Realistic Environment
+Researchers who want to create an environment in VR for the purpose of clinical simulations must deal with some problems<sup>[19]</sup>. These kinds of simulations require good real-life looking graphics and realistic effects and physics. Creating an entire software platform is hard to do so most of the developers use game engines for creating the world they want. One current engine for VR development that meets all the problems above is Unreal Engine from Epic Games. Unreal Engine is an open source game engine, so developers can edit existing functionalities and create new ones. They can simulate new scenarios or can take a base scenario created by thousands of people on the web.
 
 # References
 <sup>[1]</sup>According to [Dictionary.com](http://www.dictionary.com/browse/homeostasis): 
