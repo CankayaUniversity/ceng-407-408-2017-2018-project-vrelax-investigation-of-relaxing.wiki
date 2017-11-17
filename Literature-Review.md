@@ -7,6 +7,9 @@
 In this project, a VR Application will be developed that involves multiple relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights. In the application with recognizing the voice; analyzing the stress amount of users and making inferences from it will be made. This paper investigates different stress analysis techniques and researches in this area. We also identified similar works done in virtual reality. Paper concludes with explaining game engine to create virtual environment. 
 
 # 1. Introduction
+VRelax is the virtual reality (VR) project which is developed for patients who suffer exam anxiety. VRelax aims to detect stress level of participant via voice analysis and start the relaxing scenario for nervous participants.
+
+Recent studies -pointed through this review- proved that emotions felt by people, basically, depend on the level of stimuli which indicate the changing of person's emotion. Changing of emotions can be detected by various methods specialized for special purposes. Because, VRelax needs to detect user's voice activity real time; Empirical Mode Decomposition (EMD) is the most appropriate method to detect voice signals. This method -including many different methods- is explained in detailed through this paper.
 
 # 2. What is stress?
 In short, stress is the **disruption of homeostasis<sup>[1]</sup>**. This disruption can occur for two reasons such as _psychological stimuli_ and _physical stimuli_. These stimuli can be very different factors around us. High level noise, extremely hot and/or cold degrees can be given as examples to physical stimuli; various emotions and insomnia are examples to psychological stimuli. According to Hans Seyle (2011), stress is divided into three stages:
