@@ -37,7 +37,7 @@ TODO In this subsection: (1)	Identify the software product(s) to be produced by 
 ### 1.5. Overview
 The remainder of this document includes two parts. The second part of the document provides overall description about VRelax: Investigation of Relaxing including development methodology and user characteristics. The third part explains functionalities of VRelax: Investigation of Relaxing. Brief descriptions are provided and use cases explained in detail with diagrams. This section also includes software system attributes described in technical terms.
   
-## 2. OVERALL DESCRIPTION
+# 2. OVERALL DESCRIPTION
 ### 2.1. Product Perspective 
 VRelax: Investigation of Relaxing is a VR application that has the purpose of detecting voice signals, analyzing stress from those signals and reduce stress with scenarios created in virtual environment. Application includes different environments to reduce stress and for measuring stress it uses voice signals. The project can be divided into two parts: stress analysis with voice and reducing stress with simulations in VR. Application measures stress from participants voice and tries to reduce it with built-in scenarios.
 ### 2.2. User Characteristic 
