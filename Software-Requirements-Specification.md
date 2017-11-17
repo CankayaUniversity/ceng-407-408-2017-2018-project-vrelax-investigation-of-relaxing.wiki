@@ -12,12 +12,16 @@ Table of Contents
 ### 1.1. Purpose
 The purpose of this document is describing the VR application which is called VRelax: Investigation of Relaxing. This application aims to reduce stress with relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights and by recognizing their voice; analyze their stress amount and make inferences from it to analyze stress better. This document includes detailed information about requirements of the project. It explains user characteristics, software and hardware requirements, interfaces, project development methodologies. This document identifies the concerns of the stakeholders and how users interact with the application.
 ### 1.2. Scope
+Staying calm under effects of strong stimuli is not an easy challenge for patients who suffer intense anxiety problem. This issue makes almost impossible to do psychological treatment under stressful conditions, at the same time, it makes so difficult for patient to maintain these intense stressful situations on his own. This project allows psychologists to understand their stressful moments, and patients to relax themselves on their own.
 
-TODO In this subsection:
-(1)	 Identify the software product(s) to be produced by name  
-(2)	 Explain what the software product(s) will, and, if necessary, will not do  
-(3)	 Describe the application of the software being specified, including relevant benefits, objectives, and goals    
-(4)	 Be consistent with similar statements in higher-level specifications if they exist  
+VRelax aims to detect participant's stress level, and automatically start relaxing scenario. Due to the advanced sense of reality that VR headsets can provide, VRelax can comfort participants more effectively than trying to comfort the participant via talking with him/her. Because of its advanced technical features according to other associates, and its fully functional supportive properties for Unreal Engine; HTC Vive headset is used for this project.
+
+VRelax will automatically detect the stress level of participants via their voice signals. This functionality will eliminate the need of manual intervention by external system or user, and simplifies using of this system. After detecting critical stress interval for participant, VRelax automatically start the relaxation scenario including visual and audio contents.
+
+TODO In this subsection: (1)	Identify the software product(s) to be produced by name
+(2)	Explain what the software product(s) will, and, if necessary, will not do
+(3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals
+(4)	Be consistent with similar statements in higher-level specifications if they exist
 
 ### 1.3. Glossary
 **Term:** Definition    
@@ -31,7 +35,8 @@ TODO In this subsection:
 ### 1.4. References
 <sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
 ### 1.5. Overview
-The remainder of this document includes two parts. The second part of the document provides overall description about VRelax: Investigation of Relaxing including development methodology and user characteristics. The third part explains functionalities of VRelax: Investigation of Relaxing. Brief descriptions are provided and use cases explained in detail with diagrams. This section also includes software system attributes described in technical terms.  
+The remainder of this document includes two parts. The second part of the document provides overall description about VRelax: Investigation of Relaxing including development methodology and user characteristics. The third part explains functionalities of VRelax: Investigation of Relaxing. Brief descriptions are provided and use cases explained in detail with diagrams. This section also includes software system attributes described in technical terms.
+  
 ## 2. OVERALL DESCRIPTION
 ### 2.1. Product Perspective 
 VRelax: Investigation of Relaxing is a VR application that has the purpose of detecting voice signals, analyzing stress from those signals and reduce stress with scenarios created in virtual environment. Application includes different environments to reduce stress and for measuring stress it uses voice signals. The project can be divided into two parts: stress analysis with voice and reducing stress with simulations in VR. Application measures stress from participants voice and tries to reduce it with built-in scenarios.
