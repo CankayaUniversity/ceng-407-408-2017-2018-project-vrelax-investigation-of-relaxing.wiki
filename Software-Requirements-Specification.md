@@ -7,7 +7,7 @@ Table of Contents
 
 + [Introduction](#1-introdution)
 + [Overall Description](#2-overall-description)
-+ [Requirement Specification](#3-requirement-specification)
++ [Requirements Specification](#3-requirements-specification)
 
 
 ## 1. INTRODUCTION
