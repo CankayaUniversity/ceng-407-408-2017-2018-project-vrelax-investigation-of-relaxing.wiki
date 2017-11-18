@@ -10,10 +10,10 @@ Table of Contents
 + [Requirements Specification](#3-requirements-specification)
 
 
-## 1. INTRODUCTION
-### 1.1. Purpose
+# 1. INTRODUCTION
+## 1.1. Purpose
 The purpose of this document is describing the VR application which is called VRelax: Investigation of Relaxing. This application aims to reduce stress with relaxation scenarios to help consultants comfort themselves easily with experiencing their favorite sights and by recognizing their voice; analyze their stress amount and make inferences from it to analyze stress better. This document includes detailed information about requirements of the project. It explains user characteristics, software and hardware requirements, interfaces, project development methodologies. This document identifies the concerns of the stakeholders and how users interact with the application.
-### 1.2. Scope
+## 1.2. Scope
 Staying calm under effects of strong stimuli is not an easy challenge for patients who suffer intense anxiety problem. This issue makes almost impossible to do psychological treatment under stressful conditions, at the same time, it makes so difficult for patient to maintain these intense stressful situations on his own. This project allows psychologists to understand their stressful moments, and patients to relax themselves on their own.
 
 VRelax aims to detect participant's stress level, and automatically start relaxing scenario. Due to the advanced sense of reality that VR headsets can provide, VRelax can comfort participants more effectively than trying to comfort the participant via talking with him/her. Because of its advanced technical features according to other associates, and its fully functional supportive properties for Unreal Engine; HTC Vive headset is used for this project.
@@ -25,7 +25,7 @@ TODO In this subsection: (1)	Identify the software product(s) to be produced by 
 (3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals
 (4)	Be consistent with similar statements in higher-level specifications if they exist
 
-### 1.3. Glossary
+## 1.3. Glossary
 **Term:** Definition    
 **Participant:** The user who interacts with the simulation environment. Mostly students in this case  
 **Stakeholders:** Person who contributes anything to the project  
@@ -34,21 +34,28 @@ TODO In this subsection: (1)	Identify the software product(s) to be produced by 
 **Voice Recognition:** The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup>  
 **Voice Stress Analysis:** Deception of stress measured in the voice using voice recognition.  
 **HTC Vive:** Head-mounted virtual reality glasses with motion sensors  
-### 1.4. References
+## 1.4. References
 <sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
-### 1.5. Overview
+## 1.5. Overview
 The remainder of this document includes two parts. The second part of the document provides overall description about VRelax: Investigation of Relaxing including development methodology and user characteristics. The third part explains functionalities of VRelax: Investigation of Relaxing. Brief descriptions are provided and use cases explained in detail with diagrams. This section also includes software system attributes described in technical terms.
   
-## 2. OVERALL DESCRIPTION
-### 2.1. Product Perspective 
+# 2. OVERALL DESCRIPTION
+## 2.1. Product Perspective 
 VRelax: Investigation of Relaxing is a VR application that has the purpose of detecting voice signals, analyzing stress from those signals and reduce stress with scenarios created in virtual environment. Application includes different environments to reduce stress and for measuring stress it uses voice signals. The project can be divided into two parts: stress analysis with voice and reducing stress with simulations in VR. Application measures stress from participants voice and tries to reduce it with built-in scenarios.
-### 2.2. User Characteristic 
+## 2.2. User Characteristic 
 ### 2.2.1. Participants (Generic User)
 2.2.1.1. Participant must read English language due to stress analyze database is English.  
 2.2.1.2. Participant is expected to be able to use VR Application.  
-2.2.1.3. Participant is expected to be stressed for application to achieve its purpose.   
-## 3. REQUIREMENTS SPECIFICATION 
-### 3.1. External Interface Requirements
+2.2.1.3. Participant is expected to be stressed for application to achieve its purpose. 
+## 2.3. Operating Environment
+The application will operate on Microsoft Windows and will be exported to HTC Vive as VR application. Early production demos and prototypes will be worked on only Microsoft Windows without VR. 
+# 3. REQUIREMENTS SPECIFICATION 
+## 3.1. External Interface Requirements
 ### 3.1.1. User Interfaces 
-User interface 
+The only user interface the application has is the main menu and the GUI in the scenarios. They both will be built-in to the application and will be worked on Microsoft Windows.
 ### 3.1.2. Hardware Interfaces
+Scenarios requires HTC Vive. HTC Vive requires necessary drivers installed for Windows and 1 USB and HDMI port to work.
+### 3.1.3. Software Interfaces
+There is only operating system to make connection and there is no external software to communicate so there are no external software interface requirements.
+### 3.1.4. Communications Interfaces
+An internet connection is not required so there are no external communication interface.
