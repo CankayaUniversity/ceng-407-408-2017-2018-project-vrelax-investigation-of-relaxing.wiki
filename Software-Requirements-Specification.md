@@ -20,10 +20,10 @@ VRelax aims to detect participant's stress level, and automatically start relaxi
 
 VRelax will automatically detect the stress level of participants via their voice signals. This functionality will eliminate the need of manual intervention by external system or user, and simplifies using of this system. After detecting critical stress interval for participant, VRelax automatically start the relaxation scenario including visual and audio contents.
 
-TODO In this subsection: (1)	Identify the software product(s) to be produced by name
-(2)	Explain what the software product(s) will, and, if necessary, will not do
-(3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals
-(4)	Be consistent with similar statements in higher-level specifications if they exist
+**TODO In this subsection: (1)	Identify the software product(s) to be produced by name**
+**(2)	Explain what the software product(s) will, and, if necessary, will not do**
+**(3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals**
+**(4)	Be consistent with similar statements in higher-level specifications if they exist**
 
 ## 1.3. Glossary
 **Term:** Definition    
