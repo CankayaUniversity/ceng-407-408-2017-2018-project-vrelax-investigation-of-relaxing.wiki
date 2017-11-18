@@ -58,4 +58,4 @@ Scenarios requires HTC Vive. HTC Vive requires necessary drivers installed for W
 There is only operating system to make connection and there is no external software to communicate so there are no external software interface requirements.
 ### 3.1.4. Communications Interfaces
 An internet connection is not required so there are no external communication interface.
-## 3.2 Functional Requirements
+## 3.2. Functional Requirements
