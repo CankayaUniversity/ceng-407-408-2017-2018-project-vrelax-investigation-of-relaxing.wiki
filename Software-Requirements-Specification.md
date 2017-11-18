@@ -25,8 +25,7 @@ VRelax will automatically detect the stress level of participants via their voic
 **(3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals**
 **(4)	Be consistent with similar statements in higher-level specifications if they exist**
 
-## 1.3. Glossary
-**Term:** Definition    
+## 1.3. Glossary  
 **Participant:** The user who interacts with the simulation environment. Mostly students in this case  
 **Stakeholders:** Person who contributes anything to the project  
 **Virtual Environment:** Computer-generated, three-dimensional representation of a real world  
