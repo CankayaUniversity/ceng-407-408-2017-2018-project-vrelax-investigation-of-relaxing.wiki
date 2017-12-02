@@ -19,12 +19,6 @@ Staying calm under effects of strong stimuli is not an easy challenge for patien
 VRelax aims to detect participant's stress level, and automatically start relaxing scenario. Due to the advanced sense of reality that VR headsets can provide, VRelax can comfort participants more effectively than trying to comfort the participant via talking with him/her. Because of its advanced technical features according to other associates, and its fully functional supportive properties for Unreal Engine; HTC Vive headset is used for this project.
 
 VRelax will automatically detect the stress level of participants via their voice signals. This functionality will eliminate the need of manual intervention by external system or user, and simplifies using of this system. After detecting critical stress interval for participant, VRelax automatically start the relaxation scenario including visual and audio contents.
-
-**TODO In this subsection: (1)	Identify the software product(s) to be produced by name**
-**(2)	Explain what the software product(s) will, and, if necessary, will not do**
-**(3)	Describe the application of the software being specified, including relevant benefits, objectives, and goals**
-**(4)	Be consistent with similar statements in higher-level specifications if they exist**
-
 ## 1.3. Glossary  
 **Participant:** The user who interacts with the simulation environment. Mostly students in this case  
 **Stakeholders:** Person who contributes anything to the project  
