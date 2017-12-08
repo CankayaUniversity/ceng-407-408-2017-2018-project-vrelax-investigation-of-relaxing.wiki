@@ -41,7 +41,8 @@ VRelax: Investigation of Relaxing is a VR application that has the purpose of de
 2.2.1.2. Participant is expected to be able to use VR Application.  
 2.2.1.3. Participant is expected to be stressed for application to achieve its purpose. 
 ## 2.3. Operating Environment
-The application will operate on Microsoft Windows and will be exported to HTC Vive as VR application. Early production demos and prototypes will be worked on only Microsoft Windows without VR. 
+The application will operate on Microsoft Windows and will be exported to HTC Vive as VR application. Early production demos and prototypes will be worked on only Microsoft Windows without VR.
+ 
 # 3. REQUIREMENTS SPECIFICATION 
 ## 3.1. External Interface Requirements
 ### 3.1.1. User Interfaces 
@@ -53,3 +54,22 @@ There is only operating system to make connection and there is no external softw
 ### 3.1.4. Communications Interfaces
 An internet connection is not required so there are no external communication interface.
 ## 3.2. Functional Requirements
+## 3.3. Performance Requirements
+There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application smoothly:
+* GPU: NVIDIA GeForce GTX 1060, AMD RX 480 equivalent or better
+* CPU: Intel i5-4590/AMD FX 8350 equivalent or better
+* RAM: 4 GB or more
+* Video output: HDMI 1.4, DisplayPort 1.2 or newer
+* USB port: 1x USB 2.0 or better port
+* OS: Windows 7 SP1, Windows 8.1 or later, Windows 10
+## 3.4. Safety Requirements
+When using HTC Vive there should be an open space in the room to prevent any injuries caused by the obstacles
+## 3.5. Software System Attributes
+### 3.5.1. Portability
+VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine.
+### 3.5.2. Usability
+### 3.5.3. Adaptability
+### 3.5.4. Scalability
+### 3.5.5. Performance
+# 4. REFERENCES
+<sup>[1]</sup> "VIVE™ | Vive Ready Computers", Vive.com, 2017. [Online]. Available: https://www.vive.com/us/ready/. [Accessed: 08- Dec- 2017].
