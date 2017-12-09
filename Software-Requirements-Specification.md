@@ -5,10 +5,10 @@
 Table of Contents
 =================
 
-+ [Introduction](#1-introdution)
-+ [Overall Description](#2-overall-description)
-+ [Requirements Specification](#3-requirements-specification)
-+ [References](#4-references)
+1. [Introduction](#1-introdution)
+2. [Overall Description](#2-overall-description)
+3. [Requirements Specification](#3-requirements-specification)
+4. [References](#4-references)
 
 
 # 1. INTRODUCTION
