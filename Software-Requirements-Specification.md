@@ -20,14 +20,15 @@ Staying calm under effects of strong stimuli is not an easy challenge for patien
 VRelax aims to detect participant's stress level, and automatically start relaxing scenario. Due to the advanced sense of reality that VR headsets can provide, VRelax can comfort participants more effectively than trying to comfort the participant via talking with him/her. Because of its advanced technical features according to other associates, and its fully functional supportive properties for Unreal Engine; HTC Vive headset is used for this project.
 
 VRelax will automatically detect the stress level of participants via their voice signals. This functionality will eliminate the need of manual intervention by external system or user, and simplifies using of this system. After detecting critical stress interval for participant, VRelax automatically start the relaxation scenario including visual and audio contents.
-## 1.3. Glossary  
-**Participant:** The user who interacts with the simulation environment. Mostly students in this case  
-**Stakeholders:** Person who contributes anything to the project  
-**Virtual Environment:** Computer-generated, three-dimensional representation of a real world  
-**Virtual Reality (VR):** A realistic and immersive simulation of a three-dimensional environment which the user interacts  
-**Voice Recognition:** The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup>  
-**Voice Stress Analysis:** Deception of stress measured in the voice using voice recognition.  
-**HTC Vive:** Head-mounted virtual reality glasses with motion sensors  
+## 1.3. Glossary
+|Term |Definition |
+| :------- | :------- |
+|Participant| The user who interacts with the simulation environment. Mostly students in this case|
+|Stakeholders |Person who contributes anything to the project|  
+|Virtual Environment |Computer-generated, three-dimensional representation of a real world |
+|Virtual Reality (VR) |A realistic and immersive simulation of a three-dimensional environment which the user interacts ||Voice Recognition |The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup> | 
+|Voice Stress Analysis |Deception of stress measured in the voice using voice recognition |  
+|HTC Vive |Head-mounted virtual reality glasses with motion sensors | 
 ## 1.4. References
 <sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
 ## 1.5. Overview
@@ -67,10 +68,21 @@ There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application sm
 When using HTC Vive there should be an open space in the room to prevent any injuries caused by the obstacles
 ## 3.5. Software System Attributes
 ### 3.5.1. Portability
-VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine.
+* VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine.
 ### 3.5.2. Usability
+* When the scenario started an indicator will show the stress level in real time.
+* In the "Creek in the Forest" scenario, amount of fruits will be limited to 20.
+* In the "Seaside" scenario, rocks will be unlimited so the participant can throw as many rocks as s/he wants. 
 ### 3.5.3. Adaptability
+* Acquired stress analysis data and the application itself shall be used in other bound project KAYYEN<sup>[2]</sup> 
 ### 3.5.4. Scalability
+* Since only one participant uses the system at a time, there is no scalability requirement.
 ### 3.5.5. Performance
+* Stress analysis should be done every second both in scenarios and voice stress analysis test parts of the system.
+* Scale adjustments should be done in different locations in different scenarios.  
+* Level of detail should be changed according to distance for the sake of optimization.
+### 3.5.6. Interoperability
+* Future implementations of VRelax: Investigation of Relaxing which its interfaces, functions and configurations are completely understood and finished, should be work with bound project KAYYEN.  
 # 4. REFERENCES
-<sup>[1]</sup> "VIVE™ | Vive Ready Computers", Vive.com, 2017. [Online]. Available: https://www.vive.com/us/ready/. [Accessed: 08- Dec- 2017].
+<sup>[1]</sup> "VIVE™ | Vive Ready Computers", Vive.com, 2017. [Online]. Available: https://www.vive.com/us/ready/. [Accessed: 08- Dec- 2017].  
+<sup>[2]</sup>"Ar-Ge | Mebitech Bilişim A.Ş.", KAYYEN, 2017. [Online]. Available: http://www.mebitech.com/arge?arge=17. [Accessed: 09- Dec- 2017].
