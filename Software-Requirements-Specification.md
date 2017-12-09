@@ -5,34 +5,60 @@
 Table of Contents
 =================
 
-**1. [Introduction](#1-introduction)**    
- 1.1. [Purpose](#11-purpose)    
- 1.2. [Scope](#12-scope)  
- 1.3. [Glossary](#13-glossary)  
- 1.4. [References](#14-references)  
- 1.5. [Overview](#15-overview)   
-**2. [Overall Description](#2-overall-description)**  
- 2.1. [Product Perspective](#21-product-perspective)  
- 2.2. [User Characteristic](#22-user-characteristic)  
-  2.2.1. [Participants (Generic User)](#221-participants-generic-user)  
- 2.3. [Operating Environment](#23-operating-environment)  
-**3. [Requirements Specification](#3-requirements-specification)**  
- 3.1. [External Interface Requirements](#31-external-interface-requirements)  
-  3.1.1. [User Interfaces](#311-user-interfaces)  
-  3.1.2. [Hardware Interfaces](#312-hardware-interfaces)  
-  3.1.3. [Software Interfaces](#313-software-interfaces)  
-  3.1.4. [Communications Interfaces](#314-communications-interfaces)  
- 3.2. [Functional Requirements](#32-functional-requirements)  
- 3.3. [Performance Requirements](#33-performance-requirements)  
- 3.4. [Safety Requirements](#34-safety-requirements)  
- 3.5. [Software System Attributes](#35-software-system-attributes)  
-  3.5.1. [Portability](#351-portability)  
-  3.5.2. [Usability](#352-usability)  
-  3.5.3. [Adaptability](#353-adaptability)  
-  3.5.4. [Scalability](#354-scalability)  
-  3.5.5. [Performance](#355-performance)  
-  3.5.6. [Interoperability](#356-interoperability)  
-**4. [References](#4-references)**  
+1. [Introduction](#1-introduction)    
+
+   1.1. [Purpose](#11-purpose)    
+   
+   1.2. [Scope](#12-scope)  
+ 
+   1.3. [Glossary](#13-glossary)  
+ 
+   1.4. [References](#14-references)  
+ 
+   1.5. [Overview](#15-overview)   
+
+2. [Overall Description](#2-overall-description)
+  
+   2.1. [Product Perspective](#21-product-perspective)  
+ 
+   2.2. [User Characteristic](#22-user-characteristic)  
+  
+      1. [Participants (Generic User)](#221-participants-generic-user)  
+ 
+   2.3. [Operating Environment](#23-operating-environment)  
+
+3. [Requirements Specification](#3-requirements-specification)
+
+   3.1. [External Interface Requirements](#31-external-interface-requirements)  
+      1.  [User Interfaces](#311-user-interfaces)  
+      
+      1.  [Hardware Interfaces](#312-hardware-interfaces)
+
+      1. [Software Interfaces](#313-software-interfaces)  
+
+      1. [Communications Interfaces](#314-communications-interfaces)  
+
+   3.2. [Functional Requirements](#32-functional-requirements)  
+ 
+   3.3. [Performance Requirements](#33-performance-requirements)  
+ 
+   3.4. [Safety Requirements](#34-safety-requirements)  
+ 
+   3.5. [Software System Attributes](#35-software-system-attributes)  
+  
+      1. [Portability](#351-portability)  
+  
+      1. [Usability](#352-usability)  
+  
+      1. [Adaptability](#353-adaptability)  
+  
+      1. [Scalability](#354-scalability)  
+  
+      1. [Performance](#355-performance)  
+  
+      1. [Interoperability](#356-interoperability)  
+
+4. [References](#4-references)
 
 
 # 1. INTRODUCTION
@@ -80,6 +106,128 @@ There is only operating system to make connection and there is no external softw
 ### 3.1.4. Communications Interfaces
 An internet connection is not required so there are no external communication interface.
 ## 3.2. Functional Requirements
+### 3.2.1. Main Menu Use Case
+
+**Use Case:**
+
+* Start Voice Test
+* Choose Scenario
+* Start Selected Scenario
+* Change Volume
+* Exit
+
+![Figure 1: Use Case Diagram of Main Menu](https://image.ibb.co/i5eEfG/Main_Menu_Use_Case.jpg)
+
+_Figure 1: Use Case Diagram of Main Menu_
+
+**Brief Description:**
+
+In the Main Menu Use Case diagram above (Figure 1), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Start Voice Test, Choose Scenario, Start Selected Scenario, Change Volume, and Exit functions.
+
+**Initial Step by Step Description:**
+
+1. Participant shall start voice test to stress analysis.
+
+   1.1. If participant presses Start Voice Test button, then participant will be redirected to voice test screen.
+
+2. Participant can choose from two different relaxing scenarios which will be visible with their thumbnails.
+
+   2.1. Participant shall select the relaxing scenario that s/he desires. Then s/he can start the selected scenario.
+
+3. Participant shall determine the volume level.
+
+   3.1. If participant presses “+” button, voice level shall increase up to maximum voice level.
+
+   3.2. If participant presses “-” button, voice level shall decrease up to minimum voice level.
+
+4. Participant shall exit from the system.
+
+   4.1. If participant presses Exit button, then VRelax: Investigation of Relaxing application will terminate.
+
+### 3.2.2. Seaside Scenario Use Case
+
+**Use Case:**
+
+* Throw a Rock
+* Show Words
+* Hide Words
+* Teleport to a Location
+* Exit
+
+![Figure 2: Use Case Diagram of Seaside Scenario](https://image.ibb.co/g3WhZb/Seaside_Scenario_Use_Case.jpg)
+
+_Figure 2: Use Case Diagram of Seaside Scenario_
+
+**Brief Description:**
+
+In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Throw a Rock, Show Words, Hide Words, Teleport to a Location, and Exit functions.
+
+**Initial Step by Step Description:**
+
+1. Participant shall throw a rock into the sea to interact with the environment.
+
+   1.1. If participant doesn’t hold the rock inside his/her hand, s/he shall get the rock by pressing trackpad button.
+
+   1.2. If participant holds the rock inside his/her hand, then s/he shall throw a rock by pressing trackpad button.
+
+2. Participant shall show the words that will be used as stress analysis material.
+
+   2.1. Participant can choose to hide words to continue with opened scenario.
+
+   2.2. Participant can choose to show hidden words to continue voice test within the opened scenario.
+
+3. Participant shall teleport to the location that s/he desires.
+
+   3.1. If participant hold down the trigger button, a teleport location indicator will be shown on the virtual environment.
+
+   3.2. If participant hold down the trigger button, participant will be teleported to selected location.
+
+4. Participant shall exit from the system.
+
+   4.1. If participant presses Exit button, then s/he will be redirected to Main Menu and opened scenario shall be closed.
+
+### 3.2.3. Creek in a Forest Scenario Use Case
+
+**Use Case:**
+
+* Collect Fruit
+* Show Words
+* Hide Words
+* Teleport to a Location
+* Exit
+
+![Figure 2: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/kenNZb/Creek_in_a_Forest_Scenario.jpg)
+
+_Figure 2: Use Case Diagram of Creek in a Forest Scenario_
+
+**Brief Description:**
+
+In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Collect Fruit, Show Words, Hide Words, Teleport to a Location, and Exit functions.
+
+**Initial Step by Step Description:**
+
+1. Participant shall collect fruit(s) to interact with the environment.
+
+   1.1. If participant doesn’t hold the fruit inside his/her hand, s/he shall get the rock by pressing trackpad button.
+
+   1.2. If participant holds the fruit inside his/her hand, then s/he shall eat the fruit by pressing trackpad button.
+
+2. Participant shall show the words that will be used as stress analysis material.
+
+   2.1. Participant can choose to hide words to continue with opened scenario.
+
+   2.2. Participant can choose to show hidden words to continue voice test within the opened scenario.
+
+3. Participant shall teleport to the location that s/he desires.
+
+   3.1. If participant hold down the trigger button, a teleport location indicator will be shown on the virtual environment.
+
+   3.2. If participant hold down the trigger button, participant will be teleported to selected location.
+
+4. Participant shall exit from the system.
+
+   4.1. If participant presses Exit button, then s/he will be redirected to Main Menu and opened scenario shall be closed.
+
 ## 3.3. Performance Requirements
 There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application smoothly:
 * GPU: NVIDIA GeForce GTX 1060, AMD RX 480 equivalent or better
