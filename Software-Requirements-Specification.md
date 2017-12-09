@@ -65,7 +65,9 @@ There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application sm
 * USB port: 1x USB 2.0 or better port
 * OS: Windows 7 SP1, Windows 8.1 or later, Windows 10
 ## 3.4. Safety Requirements
-When using HTC Vive there should be an open space in the room to prevent any injuries caused by the obstacles
+When using HTC Vive there should be an open space in the room to prevent any injuries caused by the obstacles and using a VR Headset for a long time can cause dizziness and motion sickness so participants should take a break after 45 minutes of use. 
+
+The product may trigger epileptic seizures or other symptoms linked to an epileptic condition so participants who has a previous history of epilepsy should consult a doctor.
 ## 3.5. Software System Attributes
 ### 3.5.1. Portability
 * VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine.
