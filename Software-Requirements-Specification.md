@@ -196,9 +196,9 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 * Teleport to a Location
 * Exit
 
-![Figure 2: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/kenNZb/Creek_in_a_Forest_Scenario.jpg)
+![Figure 3: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/kenNZb/Creek_in_a_Forest_Scenario.jpg)
 
-_Figure 2: Use Case Diagram of Creek in a Forest Scenario_
+_Figure 3: Use Case Diagram of Creek in a Forest Scenario_
 
 **Brief Description:**
 
