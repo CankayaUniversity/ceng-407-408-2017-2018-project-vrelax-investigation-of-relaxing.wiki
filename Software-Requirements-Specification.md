@@ -60,6 +60,10 @@ Table of Contents
 
 4. [References](#4-references)
 
+## **List of Figures**  
+Figure 1: Use Case Diagram of Main Menu  
+Figure 2: Use Case Diagram of Seaside Scenario  
+Figure 3: Use Case Diagram of Creek in a Forest Scenario  
 
 # 1. INTRODUCTION
 ## 1.1. Purpose
