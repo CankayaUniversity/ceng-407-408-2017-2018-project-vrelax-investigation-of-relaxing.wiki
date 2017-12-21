@@ -132,9 +132,9 @@ In the Main Menu Use Case diagram above (Figure 1), basic operations -that parti
 
 1. Participant shall start voice test to stress analysis.
 
-   1.1. If participant presses Start Voice Test button, then participant will be redirected to voice test screen.
+   1.1. If participant presses Start Voice Test button, then participant shall be redirected to voice test screen.
 
-2. Participant can choose from two different relaxing scenarios which will be visible with their thumbnails.
+2. Participant can choose from two different relaxing scenarios which shall be visible with their thumbnails.
 
    2.1. Participant shall select the relaxing scenario that s/he desires. Then s/he can start the selected scenario.
 
@@ -146,7 +146,7 @@ In the Main Menu Use Case diagram above (Figure 1), basic operations -that parti
 
 4. Participant shall exit from the system.
 
-   4.1. If participant presses Exit button, then VRelax: Investigation of Relaxing application will terminate.
+   4.1. If participant presses Exit button, then VRelax: Investigation of Relaxing application shall terminate.
 
 ### 3.2.2. Seaside Scenario Use Case
 
@@ -174,7 +174,7 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 
    1.2. If participant holds the rock inside his/her hand, then s/he shall throw a rock by pressing trackpad button.
 
-2. Participant shall show the words that will be used as stress analysis material.
+2. Participant shall show the words that shall be used as stress analysis material.
 
    2.1. Participant can choose to hide words to continue with opened scenario.
 
@@ -182,13 +182,13 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 
 3. Participant shall teleport to the location that s/he desires.
 
-   3.1. If participant hold down the trigger button, a teleport location indicator will be shown on the virtual environment.
+   3.1. If participant holds down the trigger button, a teleport location indicator shall be shown on the virtual environment.
 
-   3.2. If participant hold down the trigger button, participant will be teleported to selected location.
+   3.2. If participant releases the trigger button, participant shall be teleported to selected location.
 
-4. Participant shall exit from the system.
+4. Participant shall exit from the scenario.
 
-   4.1. If participant presses Exit button, then s/he will be redirected to Main Menu and opened scenario shall be closed.
+   4.1. If participant presses Exit button, then s/he shall be redirected to Main Menu and opened scenario shall be closed.
 
 ### 3.2.3. Creek in a Forest Scenario Use Case
 
@@ -224,13 +224,13 @@ In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic opera
 
 3. Participant shall teleport to the location that s/he desires.
 
-   3.1. If participant hold down the trigger button, a teleport location indicator will be shown on the virtual environment.
+   3.1. If participant holds down the trigger button, a teleport location indicator shall be shown on the virtual environment.
 
-   3.2. If participant hold down the trigger button, participant will be teleported to selected location.
+   3.2. If participant releases the trigger button, participant shall be teleported to selected location.
 
-4. Participant shall exit from the system.
+4. Participant shall exit from the scenario.
 
-   4.1. If participant presses Exit button, then s/he will be redirected to Main Menu and opened scenario shall be closed.
+   4.1. If participant presses Exit button, then s/he shall be redirected to Main Menu and opened scenario shall be closed.
 
 ## 3.3. Performance Requirements
 There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application smoothly:
