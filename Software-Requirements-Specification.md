@@ -212,7 +212,7 @@ In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic opera
 
 1. Participant shall collect fruit(s) to interact with the environment.
 
-   1.1. If participant doesn’t hold the fruit inside his/her hand, s/he shall get the rock by pressing trackpad button.
+   1.1. If participant doesn’t hold the fruit inside his/her hand, s/he shall get the fruit by pressing trackpad button.
 
    1.2. If participant holds the fruit inside his/her hand, then s/he shall eat the fruit by pressing trackpad button.
 
