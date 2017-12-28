@@ -19,7 +19,7 @@ Table of Contents
   
    1.6. [References](#15-references)
 
-2. [ARCHITECTURE DESIGN](#2-overall-description)
+2. [ARCHITECTURE DESIGN](#2-architecture-design)
   
    2.1. [todo](#21-product-perspective)  
  
@@ -119,3 +119,70 @@ We are two senior students in computer engineering who are interested in serious
 <sup>[2]</sup> B.Foundation, “About – blender.org”, blender.org, 2016. [Online]. Available: https://www.blender.org/about/. [Accessed: 16-Dec-2017].  
 
 <sup>[3]</sup> "Ar-Ge | Mebitech Bilişim A.Ş.", KAYYEN, 2017. [Online]. Available: http://www.mebitech.com/arge?arge=17. [Accessed: 16- Dec- 2017].  
+
+# 2. ARCHITECTURE DESIGN  
+## 2.1. Class Diagram
+## 2.2. Architecture Design of VRelax  
+### 2.2.1. Main Menu   
+### 2.2.2. Seaside Scenario   
+### 2.2.3. Creek in a Forest Scenario   
+## 2.3. Activity Diagram  
+ACTIVITY DIAGRAM FIGURE (TODO)   
+Figure 1 shows how the entire VRelax application works as an activity diagram. When the application starts, participant shall have three options to choose, which are starting the voice test, selecting the scenario, and changing the volume level.   
+
+If participant chooses to start the voice test, the s/he shall be redirected to the voice test screen. In this screen, participant shall read the analysis words which shall be chosen according to specified analysis database. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the voice test or not.   
+
+If participant chooses to select the scenario, the s/he shall be redirected to the selection screen which contains the two relaxing scenarios. S/He then can start the selected scenario manually.   
+
+If participant chooses to change the volume level, then s/he shall be redirected to the volume option screen which includes the buttons to adjust the volume level. When s/he submits the volume level, then s/he shall be redirected to the main menu.   
+
+After the activation states “Scenario shall be started automatically” or “Participant starts the selected scenario”, selected (or default) scenario shall open. This scenario can be either “Seaside Scenario” or “Creek in a Forest Scenario”. When one of these scenarios is opened, analysis words shall be hidden in default.   
+
+If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is to show the word to continue with the voice analysis. This option could be chosen after interacting with the environment.   
+
+If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
+# 3. USE CASE REALIZATIONS
+
+Figure 2 Project Components of VRelax [todo]
+## 3.1. Brief Description of Block Diagram   
+Components of the VRelax Project are shown in the Figure 2. There are five core components of the system. These main components have sub-systems of their own and these components are shown as block diagram in the figure.   
+### 3.1.1. GUI (Graphical User Interface)   
+GUI design necessary for actors to interact with the system functions. There are five sub-system for GUI component which are Main Menu, Voice Test, Scenarios, Words Panel and Stress Level Bar. Main Menu is the start page of the system. In Main menu participant can start a voice test, choose a scenario, adjust volume level or exit from the system. In the voice test screen, participant can start a voice test and analyze his/her stress level. There will be also scenarios list to select a scenario in the voice test menu and open it when the participants voice is stressful. In the scenarios menu thumbnail of the scenarios will be shown and participant can start a scenario that s/he desires. Words panel will be shown both in scenarios when s/he wants to show the words and in voice test page to analyze stress with those pre-defined words. Finally, a stress level bar in the voice test page will give feedback to the participant about stress amount of the participant. Participant will use HTC Vive headset and a controller to access these menus. In the earliest demos that before VR implementations, keyboard and mouse is required to access these menus.  
+### 3.2.2. Environment   
+Environment component is responsible for user interactions with the objects and events in the scenarios. There are two different scenarios and they have different Objects like fruits or rocks and beach or forest and both scenarios have events like throwing a rock to the sea or eating collected fruits. The participant can do these actions and participate these events with controller of the HTC Vive.   
+### 3.2.3. Sound
+Sound is an essential component for this application because of relaxing purpose. The sound component is responsible for all sounds in the system which includes Scenario Specific Ambiance like music and Sound Effects like sea waves sound or tree leaves sound.
+### 3.2.4. Stress Analysis Structure
+This sub-system of the VRelax application responsible for the analysis of the voice. The sub-system of this component Functions which will operate in the background of the application, will calculate stress amount of the participant.
+### 3.2.5. Mechanics
+Every game system has mechanics, this module of the system is responsible for the mechanics of the VRelax. There are three sub-system which are Movement System, Interactions and Controls. Participant can move around the environment with teleport function, interact with the scenario specific objects or events using HTC Vive while background controls sub-system will handle actions. Controls is one of the core mechanics of the system due to frequent use of this module.   
+# 4. HUMAN INTERFACE DESIGN
+## 4.1. Scenario Environment   
+In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 3 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
+
+Figure 3 User Interface of Seaside Scenario* [TODO]   
+
+Participant can exit anytime and return to main menu using Exit button and with Show Words / Hide Words button show or hide the words which application uses them to analyze stress with voice. This user interface of buttons applies both scenarios which they have the same functions.   
+
+Figure 4 User Interface of Creek in a Forest Scenario* [TODO]   
+
+Creek in a Forest Scenario which is shown in Figure 4 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific trees and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest.   
+
+## 4.2. Overview of Other User Interfaces
+Figure 5 User Interface of Start Voice Test* [TODO]   
+Figure 6 User Interface of Change Volume* [TODO]   
+
+The representation of main menu shown in Figure 5. From this screen participant can access all main functions of the system. All options except “Change Volume” will redirect participant to the new page to access sub-functions. Change Volume option will open a volume bar with “+” and “-” buttons to adjust volume of the application.   
+
+Figure 7 User Interface of Start Voice Test* [TODO]   
+
+In the “Start Voice Test” page, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear when the participant applies the scenario, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level with the stress level bar.   
+
+Figure 8 User Interface of Choose a Scenario* [TODO]   
+
+Choose a Scenario which is shown in Figure 8 includes thumbnail images of the available scenarios and a start button to start the selected scenario. Selecting a scenario is indicated with a red border in this case.  
+
+# 5. REFERENCES
+<sup>[1]</sup> J. Hansen and S. Bou-Ghazale, "Getting Started with SUSAS: A Speech Under Simulated and Actual Stress Database", Fifth European Conference on Speech Communication and Technology, 1997.
+# 6. APPENDICES
+_*_ _All images used in this document does not reflect actual product and can be found in https://www.artstation.com/. User interfaces and scenario environment screens could change in the future. These images are used only for draft purposes which enlighten us about how we should proceed when we start creating user interfaces and scenarios._
