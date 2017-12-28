@@ -23,7 +23,7 @@ Table of Contents
   
    2.1. [todo](#21-product-perspective)  
  
-   2.2. [Architecture Design of VRelax](#22-user-characteristic)  
+   2.2. [Architecture Design of VRelax](#22-architecture-design-of-vrelax)  
   
       1. [Main Menu](#221-main-menu)
 
