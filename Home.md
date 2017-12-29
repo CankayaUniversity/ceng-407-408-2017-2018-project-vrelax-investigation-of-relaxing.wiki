@@ -9,7 +9,7 @@ Welcome to the VRelax: Investigation of Relaxing Project wiki, a collection of i
 ## Getting Started
 
 At the right side of the wiki page you can find;
-* Literature Review
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Literature-Review)
 * [Project Website](https://vrelax.wordpress.com)
 * [Software Requirements Specifications (SRS) Document](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Requirements-Specification)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Design-Document)
