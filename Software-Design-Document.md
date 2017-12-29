@@ -21,7 +21,7 @@ Table of Contents
 
 2. [ARCHITECTURE DESIGN](#2-architecture-design)
   
-   2.1. [todo](#21-product-perspective)  
+   2.1. [Class Diagram](#21-class-diagram)  
  
    2.2. [Architecture Design of VRelax](#22-architecture-design-of-vrelax)  
   
@@ -125,8 +125,66 @@ We are two senior students in computer engineering who are interested in serious
 ## 2.1. Class Diagram
 ## 2.2. Architecture Design of VRelax  
 ### 2.2.1. Main Menu   
+**Summary:** This system is used by participant. Participant can start voice test, choose scenario, start selected scenario, change volume, and exit from the system. 
+ 
+**Actor:** Participant  
+
+**Precondition:** Participant must run the application with appropriate devices.  
+
+**Basic Sequence:**
+1.  Participant can start voice test by pressing “Start Voice Test” button from main menu.
+2.  Participant can choose the scenario that s/he want, by pressing “Choose Scenario” button from main menu. If participant do not choose the scenario, then default scenario is considered as selected. Participant, after choosing the scenario, can start selected scenario by pressing “Start Selected Scenario” button which will be visible after choosing the scenario.
+3.  Participant can change the default volume level by pressing “Change Volume” button from main menu.
+4.  Participant can exit from the system by pressing “Exit” button from main menu.
+
+**Exception:** None  
+
+**Post Conditions:** None  
+
+**Priority:** Low  
+
 ### 2.2.2. Seaside Scenario   
-### 2.2.3. Creek in a Forest Scenario   
+**Summary:** This system is used by participant. Participant can throw a rock, show words, hide words, teleport to a location, and exit from the scenario.  
+
+**Actor:** Participant  
+
+**Precondition:** Seaside Scenario must be started automatically or manually.  
+
+**Basic Sequence:**
+1.  Participant can get the rock by pressing trackpad button, if s/he does not hold the rock inside his/her hand.
+2.  Participant can throw a rock by pressing trackpad button, if s/he holds the rock inside his/her hand.
+3.  Participant can teleport to a location by using the trigger button: if participant holds down the trigger button, teleport location indicator will be shown on the virtual environment; if participant releases the button, then s/he will be teleported to the selected location.
+4.  Participant can hide analysis words by pressing “Hide Words” button if words are visible.
+5.  Participant can show analysis words by pressing “Show Words” button if words are not visible.
+6.  Participant can go to main menu by pressing “Exit” button.  
+
+**Exception:** None  
+
+**Post Conditions:** None  
+
+**Priority:** High
+
+### 2.2.3. Creek in a Forest Scenario
+**Summary:** This system is used by participant. Participant can collect fruit, eat fruit, show words, hide words, teleport to a location, and exit from the scenario.  
+
+**Actor:** Participant  
+
+**Precondition:** Creek in a Forest Scenario must be started automatically or manually.  
+
+**Basic Sequence:**
+1.  Participant can collect the fruit by pressing trackpad button, if s/he does not hold the fruit inside his/her hand.
+2.  Participant can eat the fruit by pressing trackpad button, if s/he holds the fruit inside his/her hand.
+3.  Participant can teleport to a location by using the trigger button: if participant holds down the trigger button, teleport location indicator will be shown on the virtual environment; if participant releases the button, then s/he will be teleported to the selected location.
+4.  Participant can hide analysis words by pressing “Hide Words” button if words are visible.
+5.  Participant can show analysis words by pressing “Show Words” button if words are not visible.
+6.  Participant can go to main menu by pressing “Exit” button.
+
+**Exception:** None  
+
+**Post Conditions:** None  
+
+**Priority:** High  
+  
 ## 2.3. Activity Diagram  
 ![Activity Diagram](https://image.ibb.co/csAYXG/activitydiagram.png) 
 _Figure 2: Activity Diagram of VRelax_   
