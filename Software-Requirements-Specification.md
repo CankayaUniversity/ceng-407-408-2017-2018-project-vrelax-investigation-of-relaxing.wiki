@@ -115,24 +115,29 @@ An internet connection is not required so there are no external communication in
 **Use Case:**
 
 * Start Voice Test
+* Apply Automated Scenario
 * Choose Scenario
 * Start Selected Scenario
 * Change Volume
 * Exit
 
-![Figure 1: Use Case Diagram of Main Menu](https://image.ibb.co/i5eEfG/Main_Menu_Use_Case.jpg)
+![Figure 1: Use Case Diagram of Main Menu](https://image.ibb.co/bFUG4w/main_menu_use_case_2.jpg)
 
 _Figure 1: Use Case Diagram of Main Menu_
 
 **Brief Description:**
 
-In the Main Menu Use Case diagram above (Figure 1), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Start Voice Test, Choose Scenario, Start Selected Scenario, Change Volume, and Exit functions.
+In the Main Menu Use Case diagram above (Figure 1), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and two additional included function), which are Start Voice Test, Apply Automated Scenario, Choose Scenario, Start Selected Scenario, Change Volume, and Exit functions.
 
 **Initial Step by Step Description:**
 
 1. Participant shall start voice test to stress analysis.
 
    1.1. If participant presses Start Voice Test button, then participant shall be redirected to voice test screen.
+
+   1.2. Participant shall apply a scenario that will automatically start if participants stress level crosses the pre-defined level.
+
+      1.2.1. If participant applies a scenario, words will show up and stress analysis will begin.
 
 2. Participant can choose from two different relaxing scenarios which shall be visible with their thumbnails.
 
@@ -158,7 +163,7 @@ In the Main Menu Use Case diagram above (Figure 1), basic operations -that parti
 * Teleport to a Location
 * Exit
 
-![Figure 2: Use Case Diagram of Seaside Scenario](https://image.ibb.co/g3WhZb/Seaside_Scenario_Use_Case.jpg)
+![Figure 2: Use Case Diagram of Seaside Scenario](https://image.ibb.co/eEV0Wb/seaside_use_case.jpg)
 
 _Figure 2: Use Case Diagram of Seaside Scenario_
 
@@ -195,18 +200,19 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 **Use Case:**
 
 * Collect Fruit
+* Eat Fruit
 * Show Words
 * Hide Words
 * Teleport to a Location
 * Exit
 
-![Figure 3: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/kenNZb/Creek_in_a_Forest_Scenario.jpg)
+![Figure 3: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/nxgUPw/creek_use_case.jpg)
 
 _Figure 3: Use Case Diagram of Creek in a Forest Scenario_
 
 **Brief Description:**
 
-In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Collect Fruit, Show Words, Hide Words, Teleport to a Location, and Exit functions.
+In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and two additional included function), which are Collect Fruit, Eat Fruit, Show Words, Hide Words, Teleport to a Location, and Exit functions.
 
 **Initial Step by Step Description:**
 
