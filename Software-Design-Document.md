@@ -124,6 +124,10 @@ We are two senior students in computer engineering who are interested in serious
 
 # 2. ARCHITECTURE DESIGN  
 ## 2.1. Class Diagram
+![Class Diagram](https://image.ibb.co/iMdcwb/class_dia.png)   
+_Figure 1: Class Diagram of VRelax_ 
+ 
+Figure 1 displays information about connections between the systems within the VRelax project. VRelaxDecider Class is the main system, which includes -has access to- other systems. This class is responsible for connections between other systems, as well as, deciding the system’s flow by determining participant’s stress level. Participant class stands to represent the user of this system, who shall have the HTC Vive required for using the system. Participant shall have different functions in different scenarios which is shown via two separated classes -they are inherited from Participant Class- SeasideParticipant and CreekInAForestParticipant. UI Class represents the simple functions -affecting user interface- that user shall do in anyone of three scenes which are either scenarios or Voice Test screen. Scenario Class represent functions of all scenarios, deciding the scenario status, words visibility status; and contains the scenario’s name. VoiceTest Class is identical to Scenario Class according to functionality of deciding Voice Test status.
 ## 2.2. Architecture Design of VRelax  
 ### 2.2.1. Main Menu   
 **Summary:** This system is used by participant. Participant can start voice test, apply automated scenario, choose scenario, start selected scenario, change volume, and exit from the system. 
