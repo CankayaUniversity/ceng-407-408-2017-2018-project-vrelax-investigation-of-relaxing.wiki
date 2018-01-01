@@ -101,6 +101,7 @@ Lastly, the VR system which we will be using is HTC Vive. Participants will use 
 |SDD|Software Design Document|
 |MATLAB|Program to calculate mathematical operations and functions| 
 |VIRTUAL ENVIRONMENT (VR)|A realistic and immersive simulation of a three-dimensional environment which the user interacts|  
+|STIMULI|An event or a thing that revokes a reaction in a person|
 |GUI|Graphical User Interface | 
 |AI|Artificial Intelligence|
 ## 1.4. Overview of the Document 
