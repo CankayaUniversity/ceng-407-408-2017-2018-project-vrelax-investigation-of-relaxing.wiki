@@ -126,7 +126,7 @@ We are two senior students in computer engineering who are interested in serious
 ## 2.1. Class Diagram
 ## 2.2. Architecture Design of VRelax  
 ### 2.2.1. Main Menu   
-**Summary:** This system is used by participant. Participant can start voice test, choose scenario, start selected scenario, change volume, and exit from the system. 
+**Summary:** This system is used by participant. Participant can start voice test, apply automated scenario, choose scenario, start selected scenario, change volume, and exit from the system. 
  
 **Actor:** Participant  
 
