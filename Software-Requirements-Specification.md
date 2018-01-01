@@ -77,12 +77,13 @@ VRelax will automatically detect the stress level of participants via their voic
 ## 1.3. Glossary
 |Term |Definition |
 | :------- | :------- |
-|Participant| The user who interacts with the simulation environment. Mostly students in this case|
-|Stakeholders |Person who contributes anything to the project|  
-|Virtual Environment |Computer-generated, three-dimensional representation of a real world |
-|Virtual Reality (VR) |A realistic and immersive simulation of a three-dimensional environment which the user interacts ||Voice Recognition |The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup> | 
-|Voice Stress Analysis |Deception of stress measured in the voice using voice recognition |  
-|HTC Vive |Head-mounted virtual reality glasses with motion sensors | 
+|PARTICIPANT| The user who interacts with the simulation environment. Mostly students in this case|
+|STAKEHOLDERS|Person who contributes anything to the project|  
+|VIRTUAL ENVIRONMENT|Computer-generated, three-dimensional representation of a real world |
+|VIRTUAL REALITY (VR) |A realistic and immersive simulation of a three-dimensional environment which the user interacts ||VOICE RECOGNITION|The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup> | 
+|VOICE STRESS ANALYSIS (VSA)|Deception of stress measured in the voice using voice recognition |  
+|HTC VIVE|Head-mounted virtual reality glasses with motion sensors | 
+|STIMULI|An event or a thing that revokes a reaction in a person|
 ## 1.4. References
 <sup>[1]</sup> Dictionary.com "speech recognition," in Dictionary.com Unabridged. Source location: Random House, Inc. http://www.dictionary.com/browse/speech-recognition. Available: http://www.dictionary.com/. Accessed: November 14, 2017.
 ## 1.5. Overview
