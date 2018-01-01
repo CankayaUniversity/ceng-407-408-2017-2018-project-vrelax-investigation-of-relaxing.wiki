@@ -132,7 +132,7 @@ We are two senior students in computer engineering who are interested in serious
 **Precondition:** Participant must run the application with appropriate devices.  
 
 **Basic Sequence:**
-1.  Participant can start voice test by pressing “Start Voice Test” button from main menu.
+1.  Participant can start voice test by pressing “Start Voice Test” button from main menu. Participant shall apply a scenario to start analysis. Applied scenario will automatically start if participants stress level crosses the pre-defined level.
 2.  Participant can choose the scenario that s/he want, by pressing “Choose Scenario” button from main menu. If participant do not choose the scenario, then default scenario is considered as selected. Participant, after choosing the scenario, can start selected scenario by pressing “Start Selected Scenario” button which will be visible after choosing the scenario.
 3.  Participant can change the default volume level by pressing “Change Volume” button from main menu.
 4.  Participant can exit from the system by pressing “Exit” button from main menu.
