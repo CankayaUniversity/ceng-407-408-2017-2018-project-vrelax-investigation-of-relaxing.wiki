@@ -137,8 +137,6 @@ In the Main Menu Use Case diagram above (Figure 1), basic operations -that parti
 
    1.2. Participant shall apply a scenario that will automatically start if participants stress level crosses the pre-defined level.
 
-      1.2.1. If participant applies a scenario, words will show up and stress analysis will begin.
-
 2. Participant can choose from two different relaxing scenarios which shall be visible with their thumbnails.
 
    2.1. Participant shall select the relaxing scenario that s/he desires. Then s/he can start the selected scenario.
