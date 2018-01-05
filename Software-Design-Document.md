@@ -224,7 +224,7 @@ This sub-system of the VRelax application responsible for the analysis of the vo
 Every game system has mechanics, this module of the system is responsible for the mechanics of the VRelax. There are three sub-system which are Movement System, Interactions and Controls. Participant can move around the environment with teleport function, interact with the scenario specific objects or events using HTC Vive while background controls sub-system will handle actions. Controls is one of the core mechanics of the system due to frequent use of this module.   
 # 4. HUMAN INTERFACE DESIGN
 ## 4.1. Scenario Environment   
-In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 3 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
+In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 4 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
 
 ![Seaside Scenario](https://image.ibb.co/dW17sG/Seaside_Scenario.png)   
 _Figure 4 User Interface of Seaside Scenario*_     
