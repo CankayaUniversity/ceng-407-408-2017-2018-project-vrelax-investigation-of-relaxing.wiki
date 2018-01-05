@@ -80,7 +80,8 @@ VRelax will automatically detect the stress level of participants via their voic
 |PARTICIPANT| The user who interacts with the simulation environment. Mostly students in this case|
 |STAKEHOLDERS|Person who contributes anything to the project|  
 |VIRTUAL ENVIRONMENT|Computer-generated, three-dimensional representation of a real world |
-|VIRTUAL REALITY (VR) |A realistic and immersive simulation of a three-dimensional environment which the user interacts ||VOICE RECOGNITION|The computerized analysis of spoken words in order to identify the speaker<sup>[1]</sup> | 
+|VIRTUAL REALITY (VR) |A realistic and immersive simulation of a three-dimensional environment which the user interacts|
+|VOICE RECOGNITION|The computerized analysis of spoken words in order to identify the speaker <sup>[1]</sup>| 
 |VOICE STRESS ANALYSIS (VSA)|Deception of stress measured in the voice using voice recognition |  
 |HTC VIVE|Head-mounted virtual reality glasses with motion sensors | 
 |STIMULI|An event or a thing that evokes a reaction in a person|
