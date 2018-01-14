@@ -13,7 +13,7 @@ At the right side of the wiki page you can find;
 * [Project Website](https://vrelax.wordpress.com)
 * [Software Requirements Specifications (SRS) Document](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Requirements-Specification)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Design-Document)
-* [Project Report V1 (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/blob/master/VRelax_ProjectReport_CENG407_Final.pdf)
+* [Project Report V1 (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/blob/master/CENG407_VRelaxProjectReport.pdf)
 * Articles that could be used for further reading (Some of them are mentioned in Literature Review)
 * and more information about this project and topic
 
