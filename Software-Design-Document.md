@@ -33,6 +33,8 @@ Table of Contents
  
    2.3. [Activity Diagram](#23-activity-diagram)  
 
+   2.4. [Project Plan](#24-project-plan)   
+
 3. [USE CASE REALIZATIONS](#3-use-case-realizations)
 
    3.1. [Brief Description of Block Diagram](#31-brief-description-of-block-diagram)  
@@ -60,13 +62,14 @@ Table of Contents
 ## **List of Figures** 
 Figure 1: Class Diagram of VRelax  
 Figure 2: Activity Diagram of VRelax  
-Figure 3: Project Components of VRelax  
-Figure 4: User Interface of Seaside Scenario*  
-Figure 5: User Interface of Creek in a Forest Scenario*  
-Figure 6: User Interface of Start Voice Test*  
-Figure 7: User Interface of Change Volume*  
-Figure 8: User Interface of Start Voice Test*  
-Figure 9: User Interface of Choose a Scenario*  
+Figure 3: Gantt Chart of Work Plan   
+Figure 4: Project Components of VRelax  
+Figure 5: User Interface of Seaside Scenario*  
+Figure 6: User Interface of Creek in a Forest Scenario*  
+Figure 7: User Interface of Start Voice Test*  
+Figure 8: User Interface of Change Volume*  
+Figure 9: User Interface of Start Voice Test*  
+Figure 10: User Interface of Choose a Scenario*  
 
 # 1. INTRODUCTION
 ## 1.1. Purpose  
@@ -207,11 +210,35 @@ After the activation states “Scenario shall be started automatically” or “
 If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is to show the word to continue with the voice analysis. This option could be chosen after interacting with the environment.   
 
 If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
+## 2.4. Project Plan
+![Gantt Chart](https://image.ibb.co/c5250x/gantt_chart.jpg)   
+_Figure 3: Gantt Chart of Work Plan_  
+
+Planning a large-scale project is important because that way we can complete different tasks in time. Gantt Chart in Figure 3 represents whole development plan of the project. It includes two parts. Introduction/Conclusion and Sprint parts. Every sprint has 31 days and at the end of the all sprints there is a testing task. We have also created a table that explains the main tasks briefly and shows the assignee of the tasks. Most of the time we have worked together on the same task but there are some cases we finished different tasks in the same time.
+
+|Work Package |Brief Description | Assignee(s)|
+| :------- | :------- | :-------: |
+| Code Lookup and Research |Reviewing similar project codes, researching SUSAS database .wav files and trying to use the files.|Umut Efiloğlu & Görkem Narinoğlu|
+|Review of Codes| Compiling and running similar Github projects that have been found.|Umut Efiloğlu|
+|Preparing Work Load Plan|Writing down work packages and work loads for the project group. Editing SDD according to the work plan.|Görkem Narinoğlu|
+|SRS and SDD Finalization |Revision of SDD and SRS according to the requirement and design changes.|Umut Efiloğlu & Görkem Narinoğlu|
+|Preparing Test Plan|Planning test cases and documenting them as Test Design Specifications.|Umut Efiloğlu & Görkem Narinoğlu|
+|VSA Coding (Sprint 1)|	Creating stress analyzer application: implementing SUSAS database .wav files, usage of libraries and creating IMFs via EMD or alternatives.|Umut Efiloğlu & Görkem Narinoğlu|
+|Testing and Maintenance (Sprint 1)|Testing fundamental modules and functions of first version VSA code piece, and bug fixes. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
+|VSA Coding (Sprint 2)|Creating stress analyzer application: GUI design, UE implementation attempts, finalizing VSA structure.|Umut Efiloğlu & Görkem Narinoğlu|
+|Creating VR Environment (Sprint 2)|Creating scene, 3d objects, combining textures, materials and objects. Searching free to use materials and assets for the project.|Umut Efiloğlu|
+|Interaction Implementations (Sprint 2)	|Creating and implementing actions and interactions like teleporting, eating fruit or throwing rock etc. 	|Görkem Narinoğlu|
+|Testing and Maintenance (Sprint 2)|Testing VSA structure with all its modules, testing reliability of the structure, testing first version of VR Environment in desktop mode. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
+|Preparing Mid-Semester Presentation|Preparing short presentation to show what have been done so far and plans of future work.|Görkem Narinoğlu|
+|Creating VR Environment (Sprint 3)|Adding lightning, shadows and post processing effects to create depth and increase visual quality. Scaling objects and textures.| 	Umut Efiloğlu|
+|Interaction Implementations (Sprint 3)	|Implementing object physics and editing pre-configured action. |Görkem Narinoğlu
+|Testing and Release| Testing final product, bug fixes, documentation of final test results.|Umut Efiloğlu & Görkem Narinoğlu|
+|Final Project Report and Demo Video| Preparing final project report and creating short demo video. Uploading it to YouTube.|Umut Efiloğlu & Görkem Narinoğlu|
 # 3. USE CASE REALIZATIONS
 ![Project Components](https://image.ibb.co/esr7sG/g_rkem_block_diag.jpg)
-_Figure 3: Project Components of VRelax_   
+_Figure 4: Project Components of VRelax_   
 ## 3.1. Brief Description of Block Diagram   
-Components of the VRelax Project are shown in the Figure 3. There are five core components of the system. These main components have sub-systems of their own and these components are shown as block diagram in the figure.   
+Components of the VRelax Project are shown in the Figure 4. There are five core components of the system. These main components have sub-systems of their own and these components are shown as block diagram in the figure.   
 ### 3.1.1. GUI (Graphical User Interface)   
 GUI design necessary for actors to interact with the system functions. There are five sub-system for GUI component which are Main Menu, Voice Test, Scenarios, Words Panel and Stress Level Bar. Main Menu is the start page of the system. In Main menu participant can start a voice test, choose a scenario, adjust volume level or exit from the system. In the voice test screen, participant can start a voice test and analyze his/her stress level. There will be also scenarios list to select a scenario in the voice test menu and open it when the participants voice is stressful. In the scenarios menu thumbnail of the scenarios will be shown and participant can start a scenario that s/he desires. Words panel will be shown both in scenarios when s/he wants to show the words and in voice test page to analyze stress with those pre-defined words. Finally, a stress level bar in the voice test page will give feedback to the participant about stress amount of the participant. Participant will use HTC Vive headset and a controller to access these menus. In the earliest demos that before VR implementations, keyboard and mouse is required to access these menus.  
 ### 3.2.2. Environment   
@@ -224,35 +251,35 @@ This sub-system of the VRelax application responsible for the analysis of the vo
 Every game system has mechanics, this module of the system is responsible for the mechanics of the VRelax. There are three sub-system which are Movement System, Interactions and Controls. Participant can move around the environment with teleport function, interact with the scenario specific objects or events using HTC Vive while background controls sub-system will handle actions. Controls is one of the core mechanics of the system due to frequent use of this module.   
 # 4. HUMAN INTERFACE DESIGN
 ## 4.1. Scenario Environment   
-In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 4 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
+In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 5 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
 
 ![Seaside Scenario](https://image.ibb.co/dW17sG/Seaside_Scenario.png)   
-_Figure 4 User Interface of Seaside Scenario*_     
+_Figure 5 User Interface of Seaside Scenario*_     
 
 Participant can exit anytime and return to main menu using Exit button and with Show Words / Hide Words button show or hide the words which application uses them to analyze stress with voice. This user interface of buttons applies both scenarios which they have the same functions.   
 
 ![Creek in a Forest Scenario](https://image.ibb.co/j1Gwmb/Creek_in_a_Forest_Scenari.png)   
-_Figure 5 User Interface of Creek in a Forest Scenario*_     
+_Figure 6 User Interface of Creek in a Forest Scenario*_     
 
-Creek in a Forest Scenario which is shown in Figure 5 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific trees and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest.   
+Creek in a Forest Scenario which is shown in Figure 6 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific trees and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest.   
 
 ## 4.2. Overview of Other User Interfaces
 ![Menu](https://image.ibb.co/fRzGmb/Main_Menu.png)   
-_Figure 6 User Interface of Main Menu*_   
+_Figure 7 User Interface of Main Menu*_   
 ![Volume](https://image.ibb.co/mA7Qew/Change_Volum.png)   
-_Figure 7 User Interface of Change Volume*_     
+_Figure 8 User Interface of Change Volume*_     
 
-The representation of main menu shown in Figure 6. From this screen participant can access all main functions of the system. All options except “Change Volume” which is shown in Figure 7 will redirect participant to the new page to access sub-functions. Change Volume option will open a volume bar with “+” and “-” buttons to adjust volume of the application.  
+The representation of main menu shown in Figure 7. From this screen participant can access all main functions of the system. All options except “Change Volume” which is shown in Figure 7 will redirect participant to the new page to access sub-functions. Change Volume option will open a volume bar with “+” and “-” buttons to adjust volume of the application.  
  
 ![Start Voice](https://image.ibb.co/gEqdzw/Start_Voice_Test.png)    
-_Figure 8 User Interface of Start Voice Test*_    
+_Figure 9 User Interface of Start Voice Test*_    
 
 In the “Start Voice Test” page, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear when the participant applies the scenario, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level with the stress level bar.   
 
 ![Choose a Scenario](https://image.ibb.co/bXBU6b/Choose_A_Scenario.png)  
-_Figure 9 User Interface of Choose a Scenario*_    
+_Figure 10 User Interface of Choose a Scenario*_    
 
-Choose a Scenario which is shown in Figure 9 includes thumbnail images of the available scenarios and a start button to start the selected scenario. Selecting a scenario is indicated with a red border in this case.  
+Choose a Scenario which is shown in Figure 10 includes thumbnail images of the available scenarios and a start button to start the selected scenario. Selecting a scenario is indicated with a red border in this case.  
 
 # 5. REFERENCES
 <sup>[1]</sup> J. Hansen and S. Bou-Ghazale, "Getting Started with SUSAS: A Speech Under Simulated and Actual Stress Database", Fifth European Conference on Speech Communication and Technology, 1997.
