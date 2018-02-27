@@ -14,6 +14,7 @@ At the right side of the wiki page you can find;
 * [Software Requirements Specifications (SRS) Document](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Requirements-Specification)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/wiki/Software-Design-Document)
 * [Project Report V1 (CENG 407)](https://github.com/CankayaUniversity/ceng-407-408-project-vrelax-investigation-of-relaxing/blob/master/CENG407_VRelaxProjectReport.pdf)
+* [Second Semester Project Plan](https://docs.google.com/spreadsheets/d/1y5FzqdjjwgwQr5A6t8SV9J6X_bk4rWy0XrW1fNmMOfA/edit?usp=sharing)
 * Articles that could be used for further reading (Some of them are mentioned in Literature Review)
 * and more information about this project and topic
 
