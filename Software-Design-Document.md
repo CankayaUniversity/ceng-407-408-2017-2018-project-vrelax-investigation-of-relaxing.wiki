@@ -33,7 +33,7 @@ Table of Contents
  
    2.3. [Activity Diagram](#23-activity-diagram)  
 
-   2.4. [Project Plan](#24-project-plan)   
+   2.4. [Work Load Table](#24-work-load-table)   
 
 3. [USE CASE REALIZATIONS](#3-use-case-realizations)
 
@@ -210,7 +210,7 @@ After the activation states “Scenario shall be started automatically” or “
 If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is to show the word to continue with the voice analysis. This option could be chosen after interacting with the environment.   
 
 If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
-## 2.4. Project Plan
+## 2.4. Work Load Table
 ![Gantt Chart](https://image.ibb.co/c5250x/gantt_chart.jpg)   
 _Figure 3: Gantt Chart of Work Plan_  
 
