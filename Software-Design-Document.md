@@ -227,13 +227,15 @@ Planning a large-scale project is important because that way we can complete dif
 |Testing and Maintenance (Sprint 1)|Testing fundamental modules and functions of first version VSA code piece, and bug fixes. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |VSA Coding (Sprint 2)|Creating stress analyzer application: GUI design, UE implementation attempts, finalizing VSA structure.|Umut Efiloğlu & Görkem Narinoğlu|
 |Creating VR Environment (Sprint 2)|Creating scene, 3d objects, combining textures, materials and objects. Searching free to use materials and assets for the project.|Umut Efiloğlu|
-|Interaction Implementations (Sprint 2)	|Creating and implementing actions and interactions like teleporting, eating fruit or throwing rock etc. 	|Görkem Narinoğlu|
+|Interaction Implementations (Sprint 2)	|Creating and implementing actions and interactions like teleporting, eating fruit or throwing rock etc. |Görkem Narinoğlu|
 |Testing and Maintenance (Sprint 2)|Testing VSA structure with all its modules, testing reliability of the structure, testing first version of VR Environment in desktop mode. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Preparing Mid-Semester Presentation|Preparing short presentation to show what have been done so far and plans of future work.|Görkem Narinoğlu|
 |Creating VR Environment (Sprint 3)|Adding lightning, shadows and post processing effects to create depth and increase visual quality. Scaling objects and textures.|Umut Efiloğlu|
 |Interaction Implementations (Sprint 3)	|Implementing object physics and editing pre-configured action. |Görkem Narinoğlu
 |Testing and Release| Testing final product, bug fixes, documentation of final test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Final Project Report and Demo Video| Preparing final project report and creating short demo video. Uploading it to YouTube.|Umut Efiloğlu & Görkem Narinoğlu|
+|Project Presentation Preparation|Preparation and rehearsal of final presentation.|Umut Efiloğlu|
+|Demo Day Preparation|Final preparations of presenting the demo|Umut Efiloğlu & Görkem Narinoğlu|
 # 3. USE CASE REALIZATIONS
 ![Project Components](https://image.ibb.co/esr7sG/g_rkem_block_diag.jpg)
 _Figure 4: Project Components of VRelax_   
