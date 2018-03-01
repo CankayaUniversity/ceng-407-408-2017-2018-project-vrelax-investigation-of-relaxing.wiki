@@ -230,11 +230,13 @@ Planning a large-scale project is important because that way we can complete dif
 |Interaction Implementations (Sprint 2)	|Creating and implementing actions and interactions like teleporting, eating fruit or throwing rock etc. |Görkem Narinoğlu|
 |Testing and Maintenance (Sprint 2)|Testing VSA structure with all its modules, testing reliability of the structure, testing first version of VR Environment in desktop mode. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Preparing Mid-Semester Presentation|Preparing short presentation to show what have been done so far and plans of future work.|Görkem Narinoğlu|
+|Project Website Update|Adding updated stuff and editing existing ones on project website created in Wordpress.|Umut Efiloğlu|
 |Creating VR Environment (Sprint 3)|Adding lightning, shadows and post processing effects to create depth and increase visual quality. Scaling objects and textures.|Umut Efiloğlu|
 |Interaction Implementations (Sprint 3)	|Implementing object physics and editing pre-configured action. |Görkem Narinoğlu
 |Testing and Release| Testing final product, bug fixes, documentation of final test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Final Project Report and Demo Video| Preparing final project report and creating short demo video. Uploading it to YouTube.|Umut Efiloğlu & Görkem Narinoğlu|
-|Project Presentation Preparation|Preparation and rehearsal of final presentation.|Umut Efiloğlu|
+|Project Presentation Preparation|Preparation and rehearsal of final presentation.|Görkem Narinoğlu|
+|Project Website Update|Finalizing the website with adding final versions of the documents, screenshots and demo video.|Umut Efiloğlu|
 |Demo Day Preparation|Final preparations of presenting the demo|Umut Efiloğlu & Görkem Narinoğlu|
 # 3. USE CASE REALIZATIONS
 ![Project Components](https://image.ibb.co/esr7sG/g_rkem_block_diag.jpg)
