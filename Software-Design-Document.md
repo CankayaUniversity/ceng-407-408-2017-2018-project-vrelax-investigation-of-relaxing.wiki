@@ -211,10 +211,10 @@ If participant chooses to interact with the environment, s/he shall have two opt
 
 If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
 ## 2.4. Work Load Table
-![Gantt Chart](https://image.ibb.co/c5250x/gantt_chart.jpg)   
+![Gantt Chart](http://cdn1.theodysseyonline.com/files/2015/10/25/635813999603157536-206652313_td.png)   
 _Figure 3: Gantt Chart of Work Plan_  
 
-Planning a large-scale project is important because that way we can complete different tasks in time. Gantt Chart in Figure 3 represents whole development plan of the project. It includes two parts. Introduction/Conclusion and Sprint parts. Every sprint has 31 days and at the end of the all sprints there is a testing task. We have also created a table that explains the main tasks briefly and shows the assignee of the tasks. Most of the time we have worked together on the same task but there are some cases we finished different tasks in the same time.
+Planning a large-scale project is important because that way we can complete different tasks in time. Gantt Chart in Figure 3 represents whole development plan of the project. It includes two parts. Introduction/Conclusion and Sprint parts. Every sprint has 27 days and at the end of the all sprints there is a testing task. We have also created a table that explains the main tasks briefly and shows the assignee of the tasks. Most of the time we have worked together on the same task but there are some cases we finished different tasks at the same time.
 
 |Work Package |Brief Description | Assignee(s)|
 | :------- | :------- | :-------: |
