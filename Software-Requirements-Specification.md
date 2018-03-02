@@ -99,7 +99,7 @@ VRelax: Investigation of Relaxing is a VR application that has the purpose of de
 2.2.1.2. Participant is expected to be able to use VR Application.  
 2.2.1.3. Participant is expected to be stressed for application to achieve its purpose. 
 ## 2.3. Operating Environment
-The application will operate on Microsoft Windows and will be exported to HTC Vive as VR application. Early production demos and prototypes will be worked on only Microsoft Windows without VR.
+The application will operate on Microsoft Windows and will be exported to HTC Vive as VR application. Early production demos and prototypes will be work on only Microsoft Windows without VR.
  
 # 3. REQUIREMENTS SPECIFICATION 
 ## 3.1. External Interface Requirements
