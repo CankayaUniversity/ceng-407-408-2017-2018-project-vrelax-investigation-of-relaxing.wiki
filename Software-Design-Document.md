@@ -222,8 +222,8 @@ Planning a large-scale project is important because that way we can complete dif
 |Review of Codes| Compiling and running similar Github projects that have been found.|Umut Efiloğlu|
 |Preparing Work Load Plan|Writing down work packages and work loads for the project group. Editing SDD according to the work plan.|Görkem Narinoğlu|
 |SRS and SDD Finalization |Revision of SDD and SRS according to the requirement and design changes.|Görkem Narinoğlu|
-|Preparing Test Plan|Planning test cases and documenting them as Test Design Specifications.|Umut Efiloğlu|
-|VSA Coding (Sprint 1)|	Creating stress analyzer application: implementing SUSAS database .wav files, usage of libraries and creating IMFs via EMD or alternatives.|Umut Efiloğlu & Görkem Narinoğlu|
+|Preparing Test Plan|Planning test cases and documenting them as Test Design Specifications.|Görkem Narinoğlu|
+|VSA Coding (Sprint 1)|	Creating stress analyzer application: implementing SUSAS database .wav files, usage of libraries and creating IMFs via EMD then proceed with Hilbert Transform.|Umut Efiloğlu|
 |Testing and Maintenance (Sprint 1)|Testing fundamental modules and functions of first version VSA code piece, and bug fixes. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |VSA Coding (Sprint 2)|Creating stress analyzer application: GUI design, UE implementation attempts, finalizing VSA structure.|Umut Efiloğlu & Görkem Narinoğlu|
 |Creating VR Environment (Sprint 2)|Creating scene, 3d objects, combining textures, materials and objects. Searching free to use materials and assets for the project.|Umut Efiloğlu|
