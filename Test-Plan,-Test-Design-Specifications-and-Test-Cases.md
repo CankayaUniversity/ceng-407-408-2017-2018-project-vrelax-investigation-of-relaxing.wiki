@@ -118,3 +118,40 @@ Table of Contents
    7.28. [CFS.INTWE.01](#21-class-diagram)  
 
    7.29. [CFS.INTWE.02](#21-class-diagram)  
+
+# 1. INTRODUCTION
+
+## 1.1.  Version Control
+
+|Version No|Description of Changes|Date|
+|:-------|:-------|:-------|
+|1.0|	First Version	|Mar 13, 2018|
+
+## 1.2. Overview
+The usage of VRelax: Investigation of Relaxing under different circumstances and use cases of users called participants that determined in SRS document will be tested. 
+
+## 1.3. Scope
+This documents purpose is to ensure use cases with different circumstances work without any error. This document also covers test design specifications and the test cases of test plan.
+
+## 1.4 Terminology
+
+|Acronym|Definition|
+|:-------|:-------|
+|GUI|Graphical User Interface|
+|VSAS|Voice Stress Analysis Structure|
+|SS|Seaside Scenario|
+|CFS|Creek in a Forest Scenario|
+
+# 2. FEATURES TO BE TESTED
+This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
+
+## 2.1. Graphical User Interface (GUI)
+To make transitions between menus and different functionalities, graphical user interface components are used. There are four sub-system for GUI to test out which the GUI components reside in Main Menu, Seaside Scenario, Creek in a Forest Scenario and Voice Stress Analysis Tool. Every sub-system also includes smaller parts. Testing GUI parts will include interface functions, panels, texts and bars, buttons, etc.
+## 2.2. Voice Stress Analysis Structure (VSAS)
+This part includes test plan and test cases of Voice Stress Analysis Structure. This structure is one of the most important parts of the project because it is based on this structure. Testing of this structure includes reading voice input, analyzing voice and prompts.
+## 2.3. Seaside Scenario (SS)
+This part includes test plan and test cases of first scenario which is Seaside Scenario. In this scenario, participant shall explore the beach and interact with the created environment. Testing of this feature includes interaction functions, ambiance and sound effects and movement mechanics.
+## 2.4. Creek in a Forest Scenario (CFS)
+This part includes test plan and test cases of second scenario which is Creek in a Forest Scenario. In this scenario, participant shall explore the forest and interact with the created environment. Testing of this feature includes interaction functions, ambiance and sound effects and movement mechanics.
+# 3. FEATURES NOT TO BE TESTED
+We won’t be including testing of graphics and platform related cases like integrity of graphics and unity of textures, correct lightning, shadowing and optimization.
