@@ -211,7 +211,7 @@ If participant chooses to interact with the environment, s/he shall have two opt
 
 If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
 ## 2.4. Work Load Table
-![Gantt Chart](http://cdn1.theodysseyonline.com/files/2015/10/25/635813999603157536-206652313_td.png)   
+![Gantt Chart](https://image.ibb.co/fgxwOy/Gantt_Chart.png)   
 _Figure 3: Gantt Chart of Work Plan_  
 
 Planning a large-scale project is important because that way we can complete different tasks in time. Gantt Chart in Figure 3 represents whole development plan of the project. It includes two parts. Introduction/Conclusion and Sprint parts. Every sprint has 27 days and at the end of the all sprints there is a testing task. We have also created a table that explains the main tasks briefly and shows the assignee of the tasks. Most of the time we have worked together on the same task but there are some cases we finished different tasks at the same time.
@@ -225,14 +225,14 @@ Planning a large-scale project is important because that way we can complete dif
 |Preparing Test Plan|Planning test cases and documenting them as Test Design Specifications.|Görkem Narinoğlu|
 |VSA Coding (Sprint 1)|	Creating stress analyzer application: implementing SUSAS database .wav files, usage of libraries and creating IMFs via EMD then proceed with Hilbert Transform.|Umut Efiloğlu|
 |Testing and Maintenance (Sprint 1)|Testing fundamental modules and functions of first version VSA code piece, and bug fixes. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
-|VSA Coding (Sprint 2)|Creating stress analyzer application: GUI design, UE implementation attempts, finalizing VSA structure.|Umut Efiloğlu & Görkem Narinoğlu|
-|Creating VR Environment (Sprint 2)|Creating scene, 3d objects, combining textures, materials and objects. Searching free to use materials and assets for the project.|Umut Efiloğlu|
+|VSA Coding (Sprint 2)|Creating stress analyzer application: GUI design, UE implementation attempts, finalizing VSA structure.|Umut Efiloğlu|
+|Creating VR Environment (Sprint 2)|Creating scene, 3d objects, combining textures, materials and objects. Searching free to use materials and assets for the project.|Görkem Narinoğlu|
 |Interaction Implementations (Sprint 2)	|Creating and implementing actions and interactions like teleporting, eating fruit or throwing rock etc. |Görkem Narinoğlu|
 |Testing and Maintenance (Sprint 2)|Testing VSA structure with all its modules, testing reliability of the structure, testing first version of VR Environment in desktop mode. Documenting of test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Preparing Mid-Semester Presentation|Preparing short presentation to show what have been done so far and plans of future work.|Görkem Narinoğlu|
 |Project Website Update|Adding updated stuff and editing existing ones on project website created in Wordpress.|Umut Efiloğlu|
 |Creating VR Environment (Sprint 3)|Adding lightning, shadows and post processing effects to create depth and increase visual quality. Scaling objects and textures.|Umut Efiloğlu|
-|Interaction Implementations (Sprint 3)	|Implementing object physics and editing pre-configured action. |Görkem Narinoğlu
+|Interaction Implementations (Sprint 3)	|Implementing object physics and editing pre-configured action. |Görkem Narinoğlu|
 |Testing and Release| Testing final product, bug fixes, documentation of final test results.|Umut Efiloğlu & Görkem Narinoğlu|
 |Final Project Report and Demo Video| Preparing final project report and creating short demo video. Uploading it to YouTube.|Umut Efiloğlu & Görkem Narinoğlu|
 |Project Presentation Preparation|Preparation and rehearsal of final presentation.|Görkem Narinoğlu|
