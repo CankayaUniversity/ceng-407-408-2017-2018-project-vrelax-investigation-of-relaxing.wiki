@@ -106,7 +106,7 @@ The application will operate on Microsoft Windows and will be exported to HTC Vi
 ### 3.1.1. User Interfaces 
 The only user interface the application has is the main menu and the GUI in the scenarios. They both will be built-in to the application and will be worked on Microsoft Windows.
 ### 3.1.2. Hardware Interfaces
-Scenarios requires HTC Vive. HTC Vive requires necessary drivers installed for Windows and 1 USB and HDMI port to work.
+Scenarios requires a powerful PC with external graphics card and a HTC Vive. HTC Vive requires necessary drivers installed for Windows and 1 USB and HDMI port to work.
 ### 3.1.3. Software Interfaces
 There is only operating system to make connection and there is no external software to communicate so there are no external software interface requirements.
 ### 3.1.4. Communications Interfaces
