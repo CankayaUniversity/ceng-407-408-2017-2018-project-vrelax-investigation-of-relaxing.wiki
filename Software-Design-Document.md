@@ -257,30 +257,32 @@ Every game system has mechanics, this module of the system is responsible for th
 ## 4.1. Scenario Environment   
 In our VR application, we have two different scenarios which means two different environments. They include materials, 3D models and objects. Seaside Scenario which is shown in Figure 5 has materials like sand and sea and environment objects like rocks, grass, terrain. Participant can throw a rock to the sea or walk around in the environment with the teleport function which allows participant to move freely in the seaside.
 
-![Seaside Scenario](https://image.ibb.co/dW17sG/Seaside_Scenario.png)   
+![Seaside Scenario](https://vrelax.files.wordpress.com/2018/04/ekran5.jpg)
+![Seaside Scenario](https://image.ibb.co/kJFsfd/options_menu.png)   
 _Figure 5 User Interface of Seaside Scenario*_     
 
 Participant can exit anytime and return to main menu using Exit button and with Show Words / Hide Words button show or hide the words which application uses them to analyze stress with voice. This user interface of buttons applies both scenarios which they have the same functions.   
 
-![Creek in a Forest Scenario](https://image.ibb.co/j1Gwmb/Creek_in_a_Forest_Scenari.png)   
+![Creek in a Forest Scenario](https://image.ibb.co/bX1Mqd/forest_picture_min.png)   
+![Creek in a Forest Scenario](https://image.ibb.co/icuJLd/forest_options.png)   
 _Figure 6 User Interface of Creek in a Forest Scenario*_     
 
 Creek in a Forest Scenario which is shown in Figure 6 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific trees and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest.   
 
 ## 4.2. Overview of Other User Interfaces
-![Menu](https://image.ibb.co/fRzGmb/Main_Menu.png)   
+![Menu](https://vrelax.files.wordpress.com/2018/04/ekran1.jpg)   
 _Figure 7 User Interface of Main Menu*_   
-![Volume](https://image.ibb.co/mA7Qew/Change_Volum.png)   
+![Volume](https://image.ibb.co/muM4ty/change_volume.png)   
 _Figure 8 User Interface of Change Volume*_     
 
 The representation of main menu shown in Figure 7. From this screen participant can access all main functions of the system. All options except “Change Volume” which is shown in Figure 7 will redirect participant to the new page to access sub-functions. Change Volume option will open a volume bar with “+” and “-” buttons to adjust volume of the application.  
  
-![Start Voice](https://image.ibb.co/gEqdzw/Start_Voice_Test.png)    
+![Start Voice](https://image.ibb.co/eYLQ0d/voice_test.png)    
 _Figure 9 User Interface of Start Voice Test*_    
 
 In the “Start Voice Test” page, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear when the participant applies the scenario, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level with the stress level bar.   
 
-![Choose a Scenario](https://image.ibb.co/bXBU6b/Choose_A_Scenario.png)  
+![Choose a Scenario](https://image.ibb.co/mLpqYy/choose_a_scenario.png)  
 _Figure 10 User Interface of Choose a Scenario*_    
 
 Choose a Scenario which is shown in Figure 10 includes thumbnail images of the available scenarios and a start button to start the selected scenario. Selecting a scenario is indicated with a red border in this case.  
