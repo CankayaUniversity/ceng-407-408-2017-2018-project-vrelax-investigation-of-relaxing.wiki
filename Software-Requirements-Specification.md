@@ -252,17 +252,17 @@ When using HTC Vive there should be an open space in the room to prevent any inj
 The product may trigger epileptic seizures or other symptoms linked to an epileptic condition so participants who has a previous history of epilepsy should consult a doctor.
 ## 3.5. Software System Attributes
 ### 3.5.1. Portability
-* VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine.
+* VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine packaging tool.
 ### 3.5.2. Usability
 * When the scenario started an indicator will show the stress level in real time.
-* In the "Creek in the Forest" scenario, amount of fruits will be limited to 20.
+* In the "Creek in the Forest" scenario, amount of fruits will be limited to 100 and only 1 apple can be held before eating.
 * In the "Seaside" scenario, rocks will be unlimited so the participant can throw as many rocks as s/he wants. 
 ### 3.5.3. Adaptability
 * Acquired stress analysis data and the application itself shall be used in other bound project KAYYEN<sup>[2]</sup> 
 ### 3.5.4. Scalability
 * Since only one participant uses the system at a time, there is no scalability requirement.
 ### 3.5.5. Performance
-* Stress analysis should be done every second both in scenarios and voice stress analysis test parts of the system.
+* Stress analysis should be finished under 10 minutes in scenarios and voice stress analysis test parts of the system.
 * Scale adjustments should be done in different locations in different scenarios.  
 * Level of detail should be changed according to distance for the sake of optimization.
 ### 3.5.6. Interoperability
