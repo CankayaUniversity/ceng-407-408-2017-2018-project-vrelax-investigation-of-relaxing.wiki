@@ -266,7 +266,7 @@ _Figure 6 Options Menu of Seaside Scenario_
 
 Participant can exit anytime and return to main menu using options menu shown in Figure 6 bound to a key or trigger and with Start Voice Stress Analysis button to analyze stress with voice. This user interface of options applies both scenarios which they have the same functions.   
 
-![Creek in a Forest Scenario](https://image.ibb.co/bX1Mqd/forest_picture_min.png)   
+![Creek in a Forest Scenario](https://i.imgur.com/QX7AYAb.jpg)   
 _Figure 7 User Interface of Creek in a Forest Scenario_     
    
 
