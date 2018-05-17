@@ -279,7 +279,7 @@ Creek in a Forest Scenario which is shown in Figure 7 has materials like wood an
 ![Menu](https://vrelax.files.wordpress.com/2018/04/ekran1.jpg)   
 _Figure 9 User Interface of Main Menu_   
    
-![Volume](https://image.ibb.co/muM4ty/change_volume.png)   
+![Volume](https://i.imgur.com/eGsXWF1.png)   
 _Figure 10 User Interface of Change Volume_     
 
 The representation of main menu shown in Figure 9. From this screen participant can access all main functions of the system. All options except “Change Volume” which is shown in Figure 9 will redirect participant to the new page to access sub-functions. Change Volume option shown in Figure 10 will open a volume bar with “+” and “-” buttons to adjust volume of the application.  
@@ -289,7 +289,7 @@ _Figure 11 User Interface of Start Voice Test_
 
 In the “Start Voice Test” page shown in Figure 11, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear when the participant starts the analysis with the play button, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level when analysis of all words are finished.   
 
-![Choose a Scenario](https://image.ibb.co/mLpqYy/choose_a_scenario.png)  
+![Choose a Scenario](https://i.imgur.com/R4NT0yE.png)  
 _Figure 12 User Interface of Choose a Scenario_    
 
 Choose a Scenario which is shown in Figure 12 includes thumbnail images of the available scenarios and a start button to start the selected scenario. Selecting a scenario is indicated with a red border in this case. Participant can return previous menu with pressing back button. 
