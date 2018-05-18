@@ -7,7 +7,7 @@ Table of Contents
 
 1. [INTRODUCTION](#1-introduction)    
 
-   1.1. [Version Control](#11-version-control)    
+   1.1. [Version Control](#11--version-control)    
    
    1.2. [Overview](#12-overview)  
  
