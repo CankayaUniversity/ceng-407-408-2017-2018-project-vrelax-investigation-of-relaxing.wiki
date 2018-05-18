@@ -193,7 +193,7 @@ Figure 1 displays information about connections between the systems within the V
 **Priority:** High  
   
 ## 2.3. Activity Diagram  
-![Activity Diagram](https://preview.ibb.co/myqhLd/activity_diagram_cropped.jpg)
+![Activity Diagram](https://preview.ibb.co/b7Pod8/activity_diagram_cropped.jpg)
 
 _Figure 2: Activity Diagram of VRelax_   
 
@@ -209,7 +209,7 @@ Started scenario can be either “Seaside Scenario” or “Creek in a Forest Sc
 
 If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is pressing the menu button to choos the voice analysis screen from this menu. This option could be chosen after interacting with the environment.   
 
-If menu is visible in the scenario, then participant shall have two options. One option is to hide the menu which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is starting the voice analysis again by pressing the "Voice Stress Analysis" button, which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level.
+If menu is visible in the scenario, then participant shall have three options. One option is to hide the menu which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is starting the voice analysis again by pressing the "Start Voice Stress Analysis" button, which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level. Last option is "Exit" button which shall re-direct participant to the "Main Menu". 
 ## 2.4. Work Load Table
 ![Gantt Chart](https://image.ibb.co/fgxwOy/Gantt_Chart.png)   
 _Figure 3: Gantt Chart of Work Plan_  
