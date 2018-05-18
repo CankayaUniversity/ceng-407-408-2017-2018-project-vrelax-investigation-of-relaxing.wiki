@@ -196,7 +196,8 @@ Figure 1 displays information about connections between the systems within the V
 **Priority:** High  
   
 ## 2.3. Activity Diagram  
-![Activity Diagram](https://preview.ibb.co/myqhLd/activity_diagram_cropped.jpg) 
+![Activity Diagram](https://preview.ibb.co/myqhLd/activity_diagram_cropped.jpg)
+
 _Figure 2: Activity Diagram of VRelax_   
 
 Figure 2 shows how the entire VRelax application works as an activity diagram. When the application starts, participant shall have three options to choose, which are starting the voice test, selecting the scenario, and changing the volume level.   
