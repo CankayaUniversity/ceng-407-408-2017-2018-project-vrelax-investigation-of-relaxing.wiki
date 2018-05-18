@@ -273,7 +273,7 @@ _Figure 7 User Interface of Creek in a Forest Scenario_
 ![Creek in a Forest Scenario](https://image.ibb.co/icuJLd/forest_options.png)   
 _Figure 8 Options Menu of Creek in a Forest Scenario_     
 
-Creek in a Forest Scenario which is shown in Figure 7 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific trees and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest. Figure 8 shows the user interface of options menu. The difference between other scenario is only cosmetic so there is no functional changes.    
+Creek in a Forest Scenario which is shown in Figure 7 has materials like wood and leaves and environment objects like rocks, grass, trees. Participant can collect fruit from specific locations by teleporting over them and eat it or walk around in the environment with the teleport function which allows participant to move freely in the forest. Figure 8 shows the user interface of options menu. The difference between other scenario is only cosmetic so there is no functional changes.    
 
 ## 4.2. Overview of Other User Interfaces
 ![Menu](https://vrelax.files.wordpress.com/2018/04/ekran1.jpg)   
@@ -287,7 +287,7 @@ The representation of main menu shown in Figure 9. From this screen participant 
 ![Start Voice](https://image.ibb.co/eYLQ0d/voice_test.png)    
 _Figure 11 User Interface of Start Voice Test_    
 
-In the “Start Voice Test” page shown in Figure 11, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear when the participant starts the analysis with the play button, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level when analysis of all words are finished.   
+In the “Start Voice Test” page shown in Figure 11, participant will choose a scenario and apply it to automatically start it when his/her stress level crosses the indicated level. SUSAS Database Words <sup>[1]</sup> will appear and change when the participant starts the analysis with the play button, while the participant reads the words, application will analyze the voice and give a feedback about participant’s stress level when analysis of all words are finished.   
 
 ![Choose a Scenario](https://i.imgur.com/R4NT0yE.png)  
 _Figure 12 User Interface of Choose a Scenario_    
