@@ -196,22 +196,22 @@ Figure 1 displays information about connections between the systems within the V
 **Priority:** High  
   
 ## 2.3. Activity Diagram  
-![Activity Diagram](https://image.ibb.co/csAYXG/activitydiagram.png) 
+![Activity Diagram](https://preview.ibb.co/myqhLd/activity_diagram_cropped.jpg) 
 _Figure 2: Activity Diagram of VRelax_   
 
 Figure 2 shows how the entire VRelax application works as an activity diagram. When the application starts, participant shall have three options to choose, which are starting the voice test, selecting the scenario, and changing the volume level.   
 
-If participant chooses to start the voice test, the s/he shall be redirected to the voice test screen. In this screen, participant shall read the analysis words which shall be chosen according to specified analysis database. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the voice test or not.   
+If participant chooses to start the voice test, the s/he shall be directed to the voice test screen. In this screen, participant shall read the analysis words which shall be chosen according to specified analysis database. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level.
 
-If participant chooses to select the scenario, the s/he shall be redirected to the selection screen which contains the two relaxing scenarios. S/He then can start the selected scenario manually.   
+If participant chooses to select the scenario, the s/he shall be directed to the selection screen which contains the two relaxing scenarios. S/He then can start the selected scenario manually.   
 
 If participant chooses to change the volume level, then s/he shall be redirected to the volume option screen which includes the buttons to adjust the volume level. When s/he submits the volume level, then s/he shall be redirected to the main menu.   
 
-After the activation states “Scenario shall be started automatically” or “Participant starts the selected scenario”, selected (or default) scenario shall open. This scenario can be either “Seaside Scenario” or “Creek in a Forest Scenario”. When one of these scenarios is opened, analysis words shall be hidden in default.   
+Started scenario can be either “Seaside Scenario” or “Creek in a Forest Scenario”. When one of these scenarios is opened, voice analysis screen shall be hidden in default.   
 
-If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is to show the word to continue with the voice analysis. This option could be chosen after interacting with the environment.   
+If participant chooses to interact with the environment, s/he shall have two options. One option is (theoretically) to interact with the environment forever. Other option is pressing the menu button to choos the voice analysis screen from this menu. This option could be chosen after interacting with the environment.   
 
-If analysis words are visible in the scenario, then participant shall have two options. One option is to hide the analysis words which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is reading the analysis words which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level and s/he shall be prompted to choose that if s/he wants to continue with the scenario or not.   
+If menu is visible in the scenario, then participant shall have two options. One option is to hide the menu which shall take the participant to the step after negative answer of the nearest (previous) question. Other option is starting the voice analysis again by pressing the "Voice Stress Analysis" button, which shall end with re-evaluating the participant’s stress level. If participant’s stress level is in the critical stress interval, then s/he shall be informed about his/her stress level which is followed by that selected (or default) scenario shall be started. If participant’s stress level is not in the critical stress interval, then s/he shall be informed about his/her stress level.
 ## 2.4. Work Load Table
 ![Gantt Chart](https://image.ibb.co/fgxwOy/Gantt_Chart.png)   
 _Figure 3: Gantt Chart of Work Plan_  
