@@ -30,9 +30,9 @@ Table of Contents
 3. [Requirements Specification](#3-requirements-specification)
 
    3.1. [External Interface Requirements](#31-external-interface-requirements)  
-      1.  [User Interfaces](#311-user-interfaces)  
+      1. [User Interfaces](#311-user-interfaces)  
       
-      1.  [Hardware Interfaces](#312-hardware-interfaces)
+      1. [Hardware Interfaces](#312-hardware-interfaces)
 
       1. [Software Interfaces](#313-software-interfaces)  
 
@@ -176,9 +176,7 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 
 1. Participant shall throw a rock into the sea to interact with the environment.
 
-   1.1. If participant doesn’t hold the rock inside his/her hand, s/he shall get the rock by pressing trackpad button.
-
-   1.2. If participant holds the rock inside his/her hand, then s/he shall throw a rock by pressing trackpad button.
+   1.1. Participant can get the rock and throw it by pressing trackpad button.
 
 2. Participant shall open the options menu to access sub-functions.
 
