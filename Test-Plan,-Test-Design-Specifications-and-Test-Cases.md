@@ -126,6 +126,7 @@ Table of Contents
 |Version No|Description of Changes|Date|
 |:-------|:-------|:-------|
 |1.0|	First Version	|Mar 13, 2018|
+|2.0|	Updated test cases according to changes in software	|May 20, 2018|
 
 ## 1.2. Overview
 The usage of VRelax: Investigation of Relaxing under different circumstances and use cases of users called participants that determined in SRS document will be tested. 
