@@ -112,9 +112,7 @@ The remainder of this document includes five parts. Section 2 is the Architectur
 
 In the Section 3, a block diagram of the system displayed and explained briefly according to systems and sub-systems.  
 
-Section 4 is related to human interface design. In this section, we have shown user interfaces of menus and scenarios. Also, we briefly explained which functions can be accessed in these user interfaces.  
-
-Section 5 is references, and Section 6 is appendices to provide supporting details.
+Section 4 is related to human interface design. In this section, we have shown user interfaces of menus and scenarios. Also, we briefly explained which functions can be accessed in these user interfaces. Section 5 is references.
 
 ## 1.5. Motivation 
 We are two senior students in computer engineering who are interested in serious games. Our aim is to create combination of VR environment and voice analysis process. We both worked on a project called KAYYEN <sup>[3]</sup> which is like a preliminary project to our project and we both have taken the innovative game design course to understand gaming field better. In our internship we have worked on Unity Engine which is another game engine, used Blender and Substance Painter which we will make good use of them. Due to our ability to work on these texturing and modeling tools, we aware of the virtual environment objects which gives us to prepare our work more realistic. From time to time, we will also get support and consultancy from Mebitech which is the proposer company.
@@ -159,13 +157,12 @@ Figure 1 displays information about connections between the systems within the V
 **Precondition:** Seaside Scenario must be started automatically or manually.  
 
 **Basic Sequence:**
-1.  Participant can get the rock by pressing trackpad button, if s/he does not hold the rock inside his/her hand.
-2.  Participant can throw a rock by pressing trackpad button, if s/he holds the rock inside his/her hand.
-3.  Participant can teleport to a location by using the trigger button: if participant holds down the trigger button, teleport location indicator will be shown on the virtual environment; if participant releases the button, then s/he will be teleported to the selected location.
-4.  Participant can open the options menu by pressing bound key/trigger.
-5.  Participant can resume the scenario by pressing "Resume Scenario" button.
-6.  Participant can start analysis by entering stress analysis page with “Start Voice Stress Analysis” button.
-7.  Participant can go to main menu by pressing "Exit" button.  
+1.  Participant can get the rock and throw it by pressing trackpad button. Participant shall aim where to throw.
+2.  Participant can teleport to a location by using the trigger button, if participant holds down the trigger button, teleport location indicator will be shown on the virtual environment; if participant releases the button, then s/he will be teleported to the selected location.
+3.  Participant can open the options menu by pressing bound key/trigger.
+4.  Participant can resume the scenario by pressing "Resume Scenario" button.
+5.  Participant can start analysis by entering stress analysis page with “Start Voice Stress Analysis” button.
+6.  Participant can go to main menu by pressing "Exit" button.  
 
 **Exception:** None  
 
