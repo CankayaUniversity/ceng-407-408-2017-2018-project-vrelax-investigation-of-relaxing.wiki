@@ -158,18 +158,19 @@ In the Main Menu Use Case diagram above (Figure 1), basic operations -that parti
 **Use Case:**
 
 * Throw a Rock
-* Show Words
-* Hide Words
-* Teleport to a Location
+* Show Options Menu
+* Resume Scenario
+* Start Voice Stress Analysis
 * Exit
+* Teleport to a Location
 
-![Figure 2: Use Case Diagram of Seaside Scenario](https://image.ibb.co/eEV0Wb/seaside_use_case.jpg)
+![Figure 2: Use Case Diagram of Seaside Scenario](https://i.imgur.com/jARkKRC.png)
 
 _Figure 2: Use Case Diagram of Seaside Scenario_
 
 **Brief Description:**
 
-In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and one additional included function), which are Throw a Rock, Show Words, Hide Words, Teleport to a Location, and Exit functions.
+In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -that participant can do- are represented. Participant would choose from three distinct functions (and four additional included function), which are Throw a Rock, Show Options Menu, Resume Scenario, Start Voice Stress Analysis, Exit and Teleport to a Location functions.
 
 **Initial Step by Step Description:**
 
@@ -179,21 +180,19 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 
    1.2. If participant holds the rock inside his/her hand, then s/he shall throw a rock by pressing trackpad button.
 
-2. Participant shall show the words that shall be used as stress analysis material.
+2. Participant shall open the options menu to access sub-functions.
 
-   2.1. Participant can choose to hide words to continue with opened scenario.
+   2.1. Participant can choose resume scenario to continue with opened scenario.
 
-   2.2. Participant can choose to show hidden words to continue voice test within the opened scenario.
+   2.2. Participant can choose start voice stress analysis to enter stress analysis page.
+
+   2.3. Participant can choose exit to return main menu.
 
 3. Participant shall teleport to the location that s/he desires.
 
    3.1. If participant holds down the trigger button, a teleport location indicator shall be shown on the virtual environment.
 
    3.2. If participant releases the trigger button, participant shall be teleported to selected location.
-
-4. Participant shall exit from the scenario.
-
-   4.1. If participant presses Exit button, then s/he shall be redirected to Main Menu and opened scenario shall be closed.
 
 ### 3.2.3. Creek in a Forest Scenario Use Case
 
@@ -201,42 +200,41 @@ In the Seaside Scenario Use Case diagram above (Figure 2), basic operations -tha
 
 * Collect Fruit
 * Eat Fruit
-* Show Words
-* Hide Words
-* Teleport to a Location
+* Show Options Menu
+* Resume Scenario
+* Start Voice Stress Analysis
 * Exit
+* Teleport to a Location
 
-![Figure 3: Use Case Diagram of Creek in a Forest Scenario](https://image.ibb.co/nxgUPw/creek_use_case.jpg)
+![Figure 3: Use Case Diagram of Creek in a Forest Scenario](https://i.imgur.com/vpyaQCC.png)
 
 _Figure 3: Use Case Diagram of Creek in a Forest Scenario_
 
 **Brief Description:**
 
-In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic operations -that participant can do- are represented. Participant would choose from four distinct functions (and two additional included function), which are Collect Fruit, Eat Fruit, Show Words, Hide Words, Teleport to a Location, and Exit functions.
+In the Creek in a Forest Scenario Use Case diagram above (Figure 3), basic operations -that participant can do- are represented. Participant would choose from three distinct functions (and four additional included function), which are Collect Fruit, Eat Fruit, Show Options Menu, Resume Scenario, Start Voice Stress Analysis, Exit and Teleport to a Location functions.
 
 **Initial Step by Step Description:**
 
 1. Participant shall collect fruit(s) to interact with the environment.
 
-   1.1. If participant doesn’t hold the fruit inside his/her hand, s/he shall get the fruit by pressing trackpad button.
+   1.1. If participant doesn’t hold the fruit inside his/her hand, s/he shall get the fruit by collecting with teleporting over the fruits in the map.
 
    1.2. If participant holds the fruit inside his/her hand, then s/he shall eat the fruit by pressing trackpad button.
 
-2. Participant shall show the words that shall be used as stress analysis material.
+2. Participant shall open the options menu to access sub-functions.
 
-   2.1. Participant can choose to hide words to continue with opened scenario.
+   2.1. Participant can choose resume scenario to continue with opened scenario.
 
-   2.2. Participant can choose to show hidden words to continue voice test within the opened scenario.
+   2.2. Participant can choose start voice stress analysis to enter stress analysis page.
+
+   2.3. Participant can choose exit to return main menu.
 
 3. Participant shall teleport to the location that s/he desires.
 
    3.1. If participant holds down the trigger button, a teleport location indicator shall be shown on the virtual environment.
 
    3.2. If participant releases the trigger button, participant shall be teleported to selected location.
-
-4. Participant shall exit from the scenario.
-
-   4.1. If participant presses Exit button, then s/he shall be redirected to Main Menu and opened scenario shall be closed.
 
 ## 3.3. Performance Requirements
 There are minimum requirements<sup>[1]</sup> to run a HTC Vive VR application smoothly:
@@ -255,7 +253,7 @@ The product may trigger epileptic seizures or other symptoms linked to an epilep
 * VRelax: Investigation of Relaxing is designed for HTC Vive using Unreal Engine. The application can mainly be used with HTC Vive but it can work on other VR glasses like Oculus Rift. To do this simple changes and export operations can be integrated to the project with the help of Unreal Engine packaging tool.
 ### 3.5.2. Usability
 * When the scenario started an indicator will show the stress level in real time.
-* In the "Creek in the Forest" scenario, amount of fruits will be limited to 100 and only 1 apple can be held before eating.
+* In the "Creek in the Forest" scenario, amount of fruits will be limited to 100 and only 1 fruit can be held before eating.
 * In the "Seaside" scenario, rocks will be unlimited so the participant can throw as many rocks as s/he wants. 
 ### 3.5.3. Adaptability
 * Acquired stress analysis data and the application itself shall be used in other bound project KAYYEN<sup>[2]</sup> 
