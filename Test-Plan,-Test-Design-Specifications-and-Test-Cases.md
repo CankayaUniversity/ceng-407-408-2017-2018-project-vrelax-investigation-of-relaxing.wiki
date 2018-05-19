@@ -198,7 +198,7 @@ Participant shall start voice analysis in the scenarios with showing the words o
 Participant shall exit from the scenario with this button. Participant will be redirected to main menu.   
 
 ### 6.1.2. Test Cases
-![](https://image.ibb.co/kMaxNx/GUI_test_case_table.jpg)
+![](https://i.imgur.com/2s9IypX.png)
 ## 6.2. Voice Stress Analysis Structure (VSAS)
 ### 6.2.1. Sub features to be tested
 **6.2.1.1. Voice Input (VSAS.V_INPT)**   
@@ -226,7 +226,7 @@ Scenario specific ambient sounds and sound effects will play until the participa
 **6.3.1.3. Interact With the Environment (SS.INTWE)**   
 Participant interact with the scenario specific objects and scripted events.
 ### 6.3.2. Test Cases
-![](https://image.ibb.co/jOnNpc/SS_test_case_table.jpg)
+![](https://i.imgur.com/9ujnQZX.png)
 
 ## 6.4. Creek in a Forest Scenario (CFS)
 ## 6.4.1. Sub features to be tested   
@@ -239,7 +239,7 @@ Scenario specific ambient sounds and sound effects will play until the participa
 **6.4.1.3. Interact With the Environment (CFS.INTWE)**   
 Participant interact with the scenario specific objects and scripted events.
 ### 6.4.2. Test Cases
-![](https://image.ibb.co/iP4DvH/CFS_test_case_table.jpg)
+![](https://i.imgur.com/sPt2cni.png)
 # 7. DETAILED TEST CASES
 ## 7.1. GUI.STRTVT_BTN
 |||
