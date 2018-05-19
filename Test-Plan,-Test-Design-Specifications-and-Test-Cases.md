@@ -176,23 +176,23 @@ Participant shall read words from the SUSAS Database to analyze voice.
 **6.1.1.3. Apply Scenario Button (GUI.APLSCEN_BTN)**   
 Participant shall apply scenario to start automatically if stress level exceeds the critical interval. 
   
-**6.1.1.4. Stress Level Bar (GUI.STRS_BAR)**   
-Participant can see stress level with this bar. Bar color turns red or green according to stress level.   
+**6.1.1.4. Back Button (GUI.BCK_BTN)**   
+Participant shall go back to main menu with this button.
 
-**6.1.1.5. Choose a Scenario Button (GUI.CHOSCEN_BTN)**   
+**6.1.1.5 Duration Bar (GUI.DUR_BAR)**
+Participant shall start recording his/her voice after duration bar finishes.
+
+**6.1.1.6. Choose a Scenario Button (GUI.CHOSCEN_BTN)**   
 Participant shall choose a scenario with this button. After this button pressed, scenario thumbnails will show up.   
 
-**6.1.1.6. Start Selected Scenario Button (GUI.STRTSCEN_BTN)**   
+**6.1.1.7. Start Selected Scenario Button (GUI.STRTSCEN_BTN)**   
 Participant shall start the selected scenario with this button.   
 
-**6.1.1.7. Change Volume Button (GUI.CHNVOL_BTN)**   
+**6.1.1.8. Change Volume Button (GUI.CHNVOL_BTN)**   
 Participant can change the volume level. After pressing the button, volume bar and “+” and “-” buttons will appear to turn up or turn down the volume.   
 
-**6.1.1.8. Exit Button (GUI.EX_BTN)**   
-Participant shall exit from the application with this button.   
-
-**6.1.1.9. Show Words / Hide Words Button (GUI.SHWHDE_BTN)**   
-Participant shall start voice analysis in the scenarios with showing the words or continue to scenario with hiding words.  
+**6.1.1.9. Exit Button (GUI.EX_BTN)**   
+Participant shall exit from the application with this button.
  
 **6.1.1.10. Exit from Scenario Button (GUI.EXSCEN_BTN)**   
 Participant shall exit from the scenario with this button. Participant will be redirected to main menu.   
@@ -299,22 +299,37 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that the available scenarios are listed. |
 **Cleanup**	| Go back to previous page.
 
-## 7.5. GUI.STRS_BAR
+## 7.5. GUI.BCK_BTN
 |||
 :---|:---
-**TC_ID** | GUI.STRS_BAR
-**Purpose** | Shows stress amount of the participant.
+**TC_ID** | GUI.BCK_BTN
+**Purpose** | Returns back participant to main menu.
+**Requirements** | 3.2.1
+**Priority** | Low
+**Estimated Time Needed** | 1 Minute
+**Dependency** | Opening any page containing this button.
+**Setup** | Back button loaded.
+**Procedure** | [A01] Go to VSA Screen or Choose a Scenario page.
+|| [A02] Press back button.
+|| [V01] Observe that redirection to main menu. |
+**Cleanup**	| -
+
+## 7.6. GUI.DUR_BAR
+|||
+:---|:---
+**TC_ID** | GUI.DUR_BAR
+**Purpose** | Displays the remaining time before recording starts.
 **Requirements** | 3.2.1
 **Priority** | Medium
-**Estimated Time Needed** | 5 Minutes
-**Dependency** | Stress is analyzed with the participants voice via reference SUSAS words.
-**Setup** | Probability of stress is calculated.
+**Estimated Time Needed** | 1 Minute
+**Dependency** | Starting stress analysis.
+**Setup** | Remaining time calculated.
 **Procedure** | [A01] Go to Voice Test Screen.
-|| [A02] Read database words with a clear voice. |
-|| [V01] Observe that stress level in the stress bar. |
+|| [A02] Press start button.
+|| [V01] Observe that remaining duration bar works as intended. |
 **Cleanup**	| Go back to previous page.
 
-## 7.6. GUI.CHOSCEN_BTN
+## 7.7. GUI.CHOSCEN_BTN
 |||
 :---|:---
 **TC_ID** | GUI.CHOSCEN_BTN
@@ -328,7 +343,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that scenario thumbnails for selecting displayed correctly. |
 **Cleanup**	| Exit from the application.
 
-## 7.7. GUI.STRTSCEN_BTN.01
+## 7.8. GUI.STRTSCEN_BTN.01
 |||
 :---|:---
 **TC_ID** | GUI.STRTSCEN_BTN.01
@@ -344,7 +359,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that selected scenario launches correctly. |
 **Cleanup**	| Go back to previous page.
 
-## 7.8. GUI.STRTSCEN_BTN.02
+## 7.9. GUI.STRTSCEN_BTN.02
 |||
 :---|:---
 **TC_ID** | GUI.STRTSCEN_BTN.02
@@ -359,7 +374,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that the scenario is selected, and thumbnails border is red. |
 **Cleanup**	| Go back to previous page.
 
-## 7.9. GUI.CHNVOL_BTN.01
+## 7.10. GUI.CHNVOL_BTN.01
 |||
 :---|:---
 **TC_ID** | GUI.CHNVOL_BTN.01
@@ -373,7 +388,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that volume bar appears at the left side of the menu. |
 **Cleanup**	| Exit from the application.
 
-## 7.10. GUI.CHNVOL_BTN.02
+## 7.11. GUI.CHNVOL_BTN.02
 |||
 :---|:---
 **TC_ID** | GUI.CHNVOL_BTN.02
@@ -389,7 +404,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V02] Observe that volume is decreased, and change is displayed. |
 **Cleanup** | Exit from the application.
 
-## 7.11. GUI.EX_BTN
+## 7.12. GUI.EX_BTN
 |||
 :---|:---
 **TC_ID** | GUI.EX_BTN
@@ -403,35 +418,37 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that application closes correctly. |
 **Cleanup**	| -
 
-## 7.12. GUI.SHWHDE_BTN.01
+## 7.13. GUI.RSMSCEN_BTN
 |||
 :---|:---
-**TC_ID** | GUI.SHWHDE_BTN.01
-**Purpose** | Show SUSAS words in a scenario and start voice stress analysis.
+**TC_ID** | GUI.RSMSCEN_BTN
+**Purpose** | Resume opened scenario.
 **Requirements** | 3.2.2 – 3.2.3
-**Priority** | High
-**Estimated Time Needed** | 5 Minutes
-**Dependency** | A scenario is started.
+**Priority** | Medium
+**Estimated Time Needed** | 1 Minute
+**Dependency** | A scenario is started, and options menu opened.
 **Setup** | SUSAS Database wav files scripted and reference words come up, VSA tool started.
-**Procedure** | [A01] Press “Show Words / Hide Words” while in a scenario.
-|| [V01] Observe that VSA starts successfully. |
+**Procedure** | [A01] Open options menu while in a scenario.
+|| [A02] Press “Resume Scenario” button.
+|| [V01] Observe that scenario resumes successfully. |
 **Cleanup** | Exit from the scenario or go back to scenario.
 
-## 7.13. GUI.SHWHDE_BTN.02
+## 7.14. GUI.SHWHDE_BTN
 |||
 :---|:---
-**TC_ID** | GUI.SHWHDE_BTN.02
-**Purpose** | Ends VSA and returns to the opened scenario.
+**TC_ID** | GUI.SHWHDE_BTN
+**Purpose** | Opens voice stress test page.
 **Requirements** | 3.2.2 – 3.2.3
 **Priority** | High
 **Estimated Time Needed** | 2 Minutes
 **Dependency** | VSA tool is started within a scenario.
-**Setup** | Close operations are scripted and opened scenario resumed.
-**Procedure** | [A01] Press “Show Words / Hide Words” while VSA runs in a scenario.
-|| [A02] Observe that VSA closes correctly and scenario resumes. |
+**Setup** | Voice stress screen and functions are scripted.
+**Procedure** | [A01] Open options menu while in a scenario.
+|| [A02] Press “Start Voice Stress Analysis” while in a scenario. 
+|| [V01] Observe that VSA page opens correctly. |
 **Cleanup**	| Exit from the scenario.
 
-## 7.14. GUI.EXSCEN_BTN
+## 7.15. GUI.EXSCEN_BTN
 |||
 :---|:---
 **TC_ID** | GUI.EXSCEN_BTN
@@ -445,7 +462,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that application closes correctly. |
 **Cleanup** | -
 
-## 7.15. VSAS.V_INPT
+## 7.16. VSAS.V_INPT
 |||
 :---|:---
 **TC_ID** | VSAS.V_INPT
@@ -460,7 +477,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that microphone and voice input work as intended. |
 **Cleanup** | Go back to previous screen.
 
-## 7.16. VSAS.V_ANLYS
+## 7.17. VSAS.V_ANLYS
 |||
 :---|:---
 **TC_ID** | VSAS.V_ANLYS
@@ -475,7 +492,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that voice analysis works and shows the stress amount. |
 **Cleanup** | Go back to previous screen.
 
-## 7.17. VSAS.AUTO
+## 7.18. VSAS.AUTO
 |||
 :---|:---
 **TC_ID** | VSAS.AUTO
@@ -491,7 +508,7 @@ Participant interact with the scenario specific objects and scripted events.
 || [V02] Observe that scenario doesn’t start automatically if participant is not stressed. |
 **Cleanup**	| Go to previous screen.
 
-## 7.18. VSAS.INFO.01
+## 7.19. VSAS.INFO.01
 |||
 :---|:---
 **TC_ID** | VSAS.INFO.01
@@ -503,10 +520,10 @@ Participant interact with the scenario specific objects and scripted events.
 **Setup** | Info prompt scripted.
 **Procedure** | [A01] Complete stress analysis in VSA tool at main menu.
 || [V01] Observe that participant is informed about stress level. |
-|| [V02] Observe that participant is informed about initiation of auto scenario  |
+|| [V02] Observe that participant is informed about initiation of auto scenario.  |
 **Cleanup** | Exit from the VSA tool.
 
-## 7.19. VSAS.INFO.02
+## 7.20. VSAS.INFO.02
 |||
 :---|:---
 **TC_ID** | VSAS.INFO.02
@@ -521,14 +538,14 @@ Participant interact with the scenario specific objects and scripted events.
 || [V02] Observe that participant is informed about continuation of a scenario. |
 **Cleanup**	| Go back to previous menu.
 
-## 7.20. SS.TP_SYS.01
+## 7.21. SS.TP_SYS.01
 |||
 :---|:---
 **TC_ID** | SS.TP_SYS.01
 **Purpose** | Indicates the desired teleport location.
 **Requirements** | 3.2.2
 **Priority** | High
-**Estimated Time Needed** | 1 Minutes
+**Estimated Time Needed** | 1 Minute
 **Dependency** | Starting the Seaside Scenario.
 **Setup** | Movement system is scripted and launched.
 **Procedure** | [A01] Initiate the scenario.
@@ -536,21 +553,21 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that the teleport area is indicated. |
 **Cleanup** | Releasing the trigger button.
 
-## 7.21. SS.TP_SYS.02
+## 7.22. SS.TP_SYS.02
 |||
 :---|:---
 **TC_ID** | SS.TP_SYS.02
 **Purpose** | Teleports the participant to a desired location.
 **Requirements** | 3.2.2
 **Priority** | High
-**Estimated Time Needed** | 1 Minutes
+**Estimated Time Needed** | 1 Minute
 **Dependency** | Indicating the teleport location by holding down the trigger button.
 **Setup** | Movement system and desired location is scripted.
 **Procedure** | [A01] Release the trigger button.
 || [V01] Observe that the participant is teleported as intended. |
 **Cleanup** | -
 
-## 7.22. SS.SFX
+## 7.23. SS.SFX
 |||
 :---|:---
 **TC_ID** | SS.SFX
@@ -564,30 +581,15 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that sound effects of sea and wind works correctly. |
 **Cleanup** | Exit from the Seaside Scenario.
 
-## 7.23. SS.INTWE.01
+## 7.24. SS.INTWE
 |||
 :---|:---
-**TC_ID** | SS.INTWE.01
-**Purpose** | Gets a rock to interact.
-**Requirements** | 3.2.2
-**Priority** | High
-**Estimated Time Needed** | 1 Minute
-**Dependency** | Starting the Seaside Scenario.
-**Setup** | A rock is scripted.
-**Procedure** | [A01] Initiate the scenario.
-|| [A02] Press the trackpad button. |
-|| [V01] Observe that a rock is obtained. |
-**Cleanup**	| Pressing trackpad button again.
-
-## 7.24. SS.INTWE.02
-|||
-:---|:---
-**TC_ID** | SS.INTWE.02
+**TC_ID** | SS.INTWE
 **Purpose** | Throws the rock.
 **Requirements** | 3.2.2
 **Priority** | High
 **Estimated Time Needed** | 1 Minute
-**Dependency** | Getting a rock by pressing trackpad button.
+**Dependency** | Seaside Scenario opened and running.
 **Setup** | Physics of rock are scripted.
 **Procedure** | [A01] Aim with your sight.
 || [A02] Press the trackpad button. |
@@ -648,8 +650,8 @@ Participant interact with the scenario specific objects and scripted events.
 **Dependency** | Starting the Creek in a Forest Scenario.
 **Setup** | A fruit is scripted.
 **Procedure** | [A01] Initiate the scenario.
-|| [A02] Press the trackpad button. |
-|| [V01] Observe that a fruit is obtained and removed from tree. |
+|| [A02] Teleport over a fruit. |
+|| [V01] Observe that a fruit is obtained and removed from the world. |
 **Cleanup**	| Pressing trackpad button again.
 
 ## 7.29. CFS.INTWE.02
