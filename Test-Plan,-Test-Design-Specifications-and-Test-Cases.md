@@ -87,7 +87,7 @@ Table of Contents
 
    7.13. [GUI.RSMSCEN_BTN](#713)  
 
-   7.14. [GUI.SVAWM_BTN](#714)  
+   7.14. [GUI.VSASCEN_BTN](#714)  
 
    7.15. [GUI.EXSCEN_BTN](#715)  
 
@@ -439,10 +439,10 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that scenario resumes successfully. |
 **Cleanup** | Exit from the scenario or go back to scenario.
 
-## 7.14. GUI.SVAWM_BTN
+## 7.14. GUI.VSASCEN_BTN
 |||
 :---|:---
-**TC_ID** | GUI.SVAWM_BTN
+**TC_ID** | GUI.VSASCEN_BTN
 **Purpose** | Opens voice stress test page.
 **Requirements** | 3.2.2 – 3.2.3
 **Priority** | High
