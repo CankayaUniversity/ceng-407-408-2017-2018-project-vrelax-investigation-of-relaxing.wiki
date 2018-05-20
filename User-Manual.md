@@ -126,17 +126,14 @@ _Figure 9: Creek In A Forest Scenario SS 1_
 ![Creek In A Forest Scenario SS 2](https://image.ibb.co/cr1QbT/forest_picture_min.png)   
 _Figure 10: Creek In A Forest Scenario SS 2_
 
-![Apples In The World](https://image.ibb.co/ceAJwT/apples_withouthold.png)   
+![Apples In The World](https://image.ibb.co/bSBCrT/apples_withouthold_min.png)   
 _Figure 11: Apples In The World_
 
-![Apples In The World](https://image.ibb.co/ceAJwT/apples_withouthold.png)   
-_Figure 12: Apples In The World_
+![Teleport Indicator And Apples](https://image.ibb.co/k14XrT/apple_teleport_apple2_min.png)   
+_Figure 12: Teleport Indicator And Apples_
 
-![Teleport Indicator And Apples](https://image.ibb.co/nhF1GT/apple_teleport_apple2.png)   
-_Figure 13: Teleport Indicator And Apples_
-
-![Creek In A Forest Option Menu](https://image.ibb.co/froSqo/forest_options.png)   
-_Figure 14: Creek In A Forest Option Menu_
+![Creek In A Forest Option Menu](https://image.ibb.co/h1HVd8/forest_options_min.png)   
+_Figure 13: Creek In A Forest Option Menu_
 
 In Creek In A Forest Scenario; user can collect an -but ONLY at a time- apple, eat an apple, open the option Menu, and can choose one of three choices in the option menu. These choices are "Resume Scenario", "Start Voice Stress Analysis", and "Exit".
 
