@@ -69,45 +69,45 @@ Table of Contents
 
    7.4. [GUI.APLSCEN_BTN.02](#74)  
 
-   7.5. [GUI.STRS_BAR](#75)  
+   7.5. [GUI.BCK_BTN](#75)  
 
-   7.6. [GUI.CHOSCEN_BTN](#76)  
+   7.6. [GUI.DUR_BAR](#76)  
 
-   7.7. [GUI.STRTSCEN_BTN.01](#77)  
+   7.7. [GUI.CHOSCEN_BTN](#77)  
 
-   7.8. [GUI.STRTSCEN_BTN.02](#78)  
+   7.8. [GUI.STRTSCEN_BTN.01](#78)  
 
-   7.9. [GUI.CHNVOL_BTN.01](#79)  
+   7.9. [GUI.STRTSCEN_BTN.02](#79)  
 
-   7.10. [GUI.CHNVOL_BTN.02](#710)  
+   7.10. [GUI.CHNVOL_BTN.01](#710)  
 
-   7.11. [GUI.EX_BTN](#711)  
+   7.11. [GUI.CHNVOL_BTN.02](#711)  
 
-   7.12. [GUI.SHWHDE_BTN.01](#712)  
+   7.12. [GUI.EX_BTN](#712)  
 
-   7.13. [GUI.SHWHDE_BTN.02](#713)  
+   7.13. [GUI.RSMSCEN_BTN](#713)  
 
-   7.14. [GUI.EXSCEN_BTN](#714)  
+   7.14. [GUI.SVAWM_BTN](#714)  
 
-   7.15. [VSAS.V_INPT](#715)  
+   7.15. [GUI.EXSCEN_BTN](#715)  
 
-   7.16. [VSAS.V_ANLYS](#716)  
+   7.16. [VSAS.V_INPT](#716)  
 
-   7.17. [VSAS.AUTO](#717)  
+   7.17. [VSAS.V_ANLYS](#717)  
 
-   7.18. [VSAS.INFO.01](#718)  
+   7.18. [VSAS.AUTO](#718)  
 
-   7.19. [VSAS.INFO.02](#719)  
+   7.19. [VSAS.INFO.01](#719)  
 
-   7.20. [SS.TP_SYS.01](#720)  
+   7.20. [VSAS.INFO.02](#720)  
 
-   7.21. [SS.TP_SYS.02](#721)  
+   7.21. [SS.TP_SYS.01](#721)  
 
-   7.22. [SS.SFX](#722)  
+   7.22. [SS.TP_SYS.02](#722)  
 
-   7.23. [SS.INTWE.01](#723)  
+   7.23. [SS.SFX](#723)  
 
-   7.24. [SS.INTWE.02](#724)  
+   7.24. [SS.INTWE](#724)  
 
    7.25. [CFS.TP_SYS.01](#725)  
 
@@ -433,10 +433,10 @@ Participant interact with the scenario specific objects and scripted events.
 || [V01] Observe that scenario resumes successfully. |
 **Cleanup** | Exit from the scenario or go back to scenario.
 
-## 7.14. GUI.SHWHDE_BTN
+## 7.14. GUI.SVAWM_BTN
 |||
 :---|:---
-**TC_ID** | GUI.SHWHDE_BTN
+**TC_ID** | GUI.SVAWM_BTN
 **Purpose** | Opens voice stress test page.
 **Requirements** | 3.2.2 – 3.2.3
 **Priority** | High
