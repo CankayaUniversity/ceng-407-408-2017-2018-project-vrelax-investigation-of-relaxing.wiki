@@ -193,9 +193,15 @@ Participant can change the volume level. After pressing the button, volume bar a
 
 **6.1.1.9. Exit Button (GUI.EX_BTN)**   
 Participant shall exit from the application with this button.
- 
-**6.1.1.10. Exit from Scenario Button (GUI.EXSCEN_BTN)**   
-Participant shall exit from the scenario with this button. Participant will be redirected to main menu.   
+
+**6.1.1.10. Resume Scenario Button (GUI.RSMSCEN_BTN)**   
+Participant shall continue with the current scenario from paused frame.  
+
+**6.1.1.11. Start Voice Stress Analysis Button (GUI.VSASCEN_BTN)**   
+Participant shall open Voice Analysis screen.
+
+**6.1.1.12. Exit from Scenario Button (GUI.EXSCEN_BTN)**   
+Participant shall exit from the scenario with this button. Participant will be redirected to main menu.
 
 ### 6.1.2. Test Cases
 ![](https://i.imgur.com/2s9IypX.png)
