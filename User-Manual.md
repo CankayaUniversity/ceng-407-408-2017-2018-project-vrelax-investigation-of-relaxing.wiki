@@ -9,9 +9,7 @@ Table of Contents
 
    1.1. [Read Me First](#11--read-me-first)
 
-2. [USER INTERFACE AND CONTROLS](#2-user-interface-and-controls)     
-
-3. [APPENDIX](#4-appendix) 
+2. [USER INTERFACE AND CONTROLS](#2-user-interface-and-controls)
 
 # 1. BASICS
 
@@ -140,7 +138,7 @@ _Figure 13: Teleport Indicator And Apples_
 ![Creek In A Forest Option Menu](https://image.ibb.co/froSqo/forest_options.png)   
 _Figure 14: Creek In A Forest Option Menu_
 
-In Seaside Scenario; user can throw a rock, open the option Menu, and can choose one of three choices in the option menu. These choices are "Resume Scenario", "Start Voice Stress Analysis", and "Exit".
+In Creek In A Forest Scenario; user can collect an -but ONLY at a time- apple, eat an apple, open the option Menu, and can choose one of three choices in the option menu. These choices are "Resume Scenario", "Start Voice Stress Analysis", and "Exit".
 
 |UI Element|Definition|
 |:-------|:-------|
@@ -151,8 +149,10 @@ In Seaside Scenario; user can throw a rock, open the option Menu, and can choose
 |HTC Vive Buttons|Definition|
 |:-------|:-------|
 |Grip Button|When pressed, Option Menu Shall open and game shall pause|
-|Trackpad Button|When pressed, user shall throw a rock|
+|Trackpad Button|When pressed, user shall eat an apple if s/he has one|
 |Trigger Button|When pressed and hold, teleport indicator shall appear; when released user shall teleport to this location|
 
-# 3. APPENDIX
-...
+|Creek In A Forest Scenario Specific UI and Controls|Definition|
+|:-------|:-------|
+|3D Apple Model|Apples are represented as 3D models. They can be found in the world. They spreads red light around them in 3D world. When they are collected by user, they shall appear on the right side of the screen and stick to the user |
+|Collecting an Apple|When user teleports on the apple, s/he shall automatically collects apple|
