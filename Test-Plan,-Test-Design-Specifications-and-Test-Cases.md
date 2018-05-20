@@ -527,7 +527,7 @@ Participant interact with the scenario specific objects and scripted events.
 |||
 :---|:---
 **TC_ID** | VSAS.INFO.02
-**Purpose** | Informs participant in the scenario about stress level and contuniation of scenario.
+**Purpose** | Informs participant in the scenario about stress level.
 **Requirements** | 3.2.1 - 3.2.2 - 3.2.3
 **Priority** | Low
 **Estimated Time Needed** | 1 Minute
@@ -535,7 +535,6 @@ Participant interact with the scenario specific objects and scripted events.
 **Setup** | Info prompt scripted.
 **Procedure** | [A01] Complete stress analysis in VSA tool at a scenario.
 || [V01] Observe that participant is informed about stress level. |
-|| [V02] Observe that participant is informed about continuation of a scenario. |
 **Cleanup**	| Go back to previous menu.
 
 ## 7.21. SS.TP_SYS.01
