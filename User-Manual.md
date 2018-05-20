@@ -40,12 +40,14 @@ _Figure 1: Main Menu of VRelax_
 
 In Main Menu, user shall have four options which are "Start Voice Test", "Choose a Scenario", "Change Volume", and "Exit". These options are:
 
-|Option|Definition of Option|
+|UI Element|Definition|
 |:-------|:-------|
 |Start Voice Test|User shall be directed to the Voice Test Screen|
 |Choose a Scenario|User shall be directed to the Scenario Choosing Screen|
 |Change Volume|Volume Bar shall open at the right of the screen|
 |Exit|Application shall close|
+
+___
 
 ![Change Volume](https://image.ibb.co/hQk1GT/change_volume.png)   
 _Figure 2: Change Volume Option_
@@ -58,6 +60,8 @@ When Change Volume button is clicked,there shall be two buttons and one bar on t
 |Minus Button|When clicked, volume level shall decrease|
 |Volume Bar|Volume Bar represents the level of system volume|
 
+___
+
 ![Choose a Scenario](https://image.ibb.co/hkPvbT/choose_a_scenario.png)   
 _Figure 3: Choose a Scenario Button_
 
@@ -69,6 +73,8 @@ When Choose a Scenario button is clicked in the Main Menu, Choosing Scenario Scr
 |Start Selected Scenario Button|When clicked, selected scenario shall start|
 |Scenario Thumbnails|They represents scenarios, and they can be clicked to select desired scenario|
 |Red Box Outline|Represents selected scenario|
+
+___
 
 ![Voice Test](https://image.ibb.co/kwjHqo/voice_test.png)   
 _Figure 4: Voice Test Screen_
@@ -85,6 +91,8 @@ When Start Voice Test button is clicked in the Main Menu, Voice Test Screen shal
 |Upper Text|Inform user about how s/he should use the system|
 |Middle Text|SUSAS Database Words are written in this section|
 |Lower Text|Inform user that his/her voice is recording|
+
+___
 
 ![Seaside Scenario SS 1](https://image.ibb.co/igs938/Seaside_scene_from_top.png)   
 _Figure 5: Seaside Scenario SS 1_
@@ -108,9 +116,43 @@ In Seaside Scenario; user can throw a rock, open the option Menu, and can choose
 
 |HTC Vive Buttons|Definition|
 |:-------|:-------|
-|Grip Button|When clicked, ...|
-|Trackpad Button|When clicked, ...|
-|Trigger Button|When clicked, ...|
+|Grip Button|When pressed, Option Menu Shall open and game shall pause|
+|Trackpad Button|When pressed, user shall throw a rock|
+|Trigger Button|When pressed and hold, teleport indicator shall appear; when released user shall teleport to this location|
+
+___
+
+![Creek In A Forest Scenario SS 1](https://image.ibb.co/fLNWGT/Can_teleport_on_water.png)   
+_Figure 9: Creek In A Forest Scenario SS 1_
+
+![Creek In A Forest Scenario SS 2](https://image.ibb.co/cr1QbT/forest_picture_min.png)   
+_Figure 10: Creek In A Forest Scenario SS 2_
+
+![Apples In The World](https://image.ibb.co/ceAJwT/apples_withouthold.png)   
+_Figure 11: Apples In The World_
+
+![Apples In The World](https://image.ibb.co/ceAJwT/apples_withouthold.png)   
+_Figure 12: Apples In The World_
+
+![Teleport Indicator And Apples](https://image.ibb.co/nhF1GT/apple_teleport_apple2.png)   
+_Figure 13: Teleport Indicator And Apples_
+
+![Creek In A Forest Option Menu](https://image.ibb.co/froSqo/forest_options.png)   
+_Figure 14: Creek In A Forest Option Menu_
+
+In Seaside Scenario; user can throw a rock, open the option Menu, and can choose one of three choices in the option menu. These choices are "Resume Scenario", "Start Voice Stress Analysis", and "Exit".
+
+|UI Element|Definition|
+|:-------|:-------|
+|Resume Scenario Button|When clicked, opened scenario shall continue|
+|Start Voice Stress Analysis Button|When clicked, Voice Analysis screen shall open|
+|Exit Button|When clicked, user shall be redirected to the Main Menu|
+
+|HTC Vive Buttons|Definition|
+|:-------|:-------|
+|Grip Button|When pressed, Option Menu Shall open and game shall pause|
+|Trackpad Button|When pressed, user shall throw a rock|
+|Trigger Button|When pressed and hold, teleport indicator shall appear; when released user shall teleport to this location|
 
 # 3. APPENDIX
 ...
